@@ -1,5 +1,5 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const API = "http://localhost:5001/api";
+    const API = window.KOKOBEADS_API;
     const CART_KEY = "kokobeadsCart";
 
     const form = document.getElementById("checkoutForm");

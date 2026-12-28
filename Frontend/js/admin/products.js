@@ -1,4 +1,4 @@
-const PRODUCT_API = "http://localhost:5001/api";
+const PRODUCT_API = window.KOKOBEADS_API;
 
 const productModal = document.getElementById("productModal");
 const productForm = document.getElementById("productForm");

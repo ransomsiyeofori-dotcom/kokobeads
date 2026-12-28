@@ -1,4 +1,4 @@
-const CUSTOMER_ACCOUNT_API = "http://localhost:5001/api/customers";
+const CUSTOMER_ACCOUNT_API = window.KOKOBEADS_API + "/customers";
 
 const customerName = document.getElementById("customerName");
 const accountFullName = document.getElementById("accountFullName");

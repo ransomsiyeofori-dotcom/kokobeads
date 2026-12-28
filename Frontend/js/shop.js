@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-    const API_URL = "http://localhost:5001/api";
+    const API_URL = window.KOKOBEADS_API;
 
     const productGrid = document.getElementById("productGrid");
     const productSearch = document.getElementById("productSearch");

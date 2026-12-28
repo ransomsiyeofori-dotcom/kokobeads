@@ -1,4 +1,4 @@
-const API_BASE_URL = "http://localhost:5001/api";
+const API_BASE_URL = window.KOKOBEADS_API;
 
 const adminSidebar = document.getElementById("adminSidebar");
 const sidebarToggle = document.getElementById("sidebarToggle");

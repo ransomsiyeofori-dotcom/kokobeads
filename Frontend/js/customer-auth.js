@@ -1,4 +1,4 @@
-const CUSTOMER_API = "http://localhost:5001/api/customers";
+const CUSTOMER_API = window.KOKOBEADS_API + "/customers";
 
 const loginForm = document.getElementById("customerLoginForm");
 const registerForm = document.getElementById("customerRegisterForm");

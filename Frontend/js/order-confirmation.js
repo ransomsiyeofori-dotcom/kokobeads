@@ -1,4 +1,4 @@
-const CONFIRMATION_API = "http://localhost:5001/api";
+const CONFIRMATION_API = window.KOKOBEADS_API;
 
 const messageElement = document.getElementById("confirmationMessage");
 const detailsElement = document.getElementById("orderDetails");

@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!form || !submitButton || !statusMessage) return;
 
-    const API_URL = "http://localhost:5001/api";
+    const API_URL = window.KOKOBEADS_API;
     const WHATSAPP_NUMBER = "2349061465918";
 
     form.addEventListener("submit", async (event) => {
