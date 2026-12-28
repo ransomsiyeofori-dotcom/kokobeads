@@ -81,7 +81,12 @@ app.get("/", (req, res) => {
 });
 
 async function startServer() {
-    await connectDB();
+    const databaseConnected = await connectDB();
+
+    if (!databaseConnected) {
+        console.error("KOKOBEADS startup aborted: MongoDB connection is required.");
+        process.exit(1);
+    }
 
     app.listen(PORT, "0.0.0.0", () => {
         console.log("-----------------------------------");
