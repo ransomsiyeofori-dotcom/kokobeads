@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!Backend/.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# macOS
+.DS_Store
+
+# Editor files
+.idea/
+.vscode/
+
+# Development backups
+*.backup
+*.backup*
+*.bak
+*.before-*
+
+# Generated files
+coverage/
+dist/
+build/
+
+# Android generated files
+Android-App/android/.gradle/
+Android-App/android/local.properties
+Android-App/android/app/build/
+Android-App/android/.idea/
+
+# Android signing credentials
+*.jks
+*.keystore
+key.properties
+*backup*
+*.before-*
+*.pre-*

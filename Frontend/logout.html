@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KOKOBEADS Logout</title>
+</head>
+<body>
+    <h2>Logging out...</h2>
+    <p id="status">Please wait.</p>
+
+    <script>
+        fetch("http://localhost:5001/api/customers/logout", {
+            method: "POST",
+            credentials: "include"
+        })
+        .then(response => response.json())
+        .then(result => {
+            document.getElementById("status").textContent =
+                result.message || "You have been logged out.";
+        })
+        .catch(() => {
+            document.getElementById("status").textContent =
+                "Logout failed. Please check that the backend is running.";
+        });
+    </script>
+</body>
+</html>

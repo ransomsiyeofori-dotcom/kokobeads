@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Administrator Login | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/admin/login.css">
+</head>
+<body>
+
+    <main class="login-page">
+
+        <section class="login-decoration">
+            <a href="../index.html" class="brand">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <div class="decoration-content">
+                <span class="eyebrow">ADMINISTRATION PORTAL</span>
+
+                <h1>
+                    Elegance in every detail.
+                    <span>Excellence in every experience.</span>
+                </h1>
+
+                <p>
+                    Manage your collections, inventory and customer
+                    orders from your KOKOBEADS administration centre.
+                </p>
+            </div>
+
+            <span class="decoration-footer">
+                KOKOBEADS · ADMINISTRATION
+            </span>
+        </section>
+
+        <section class="login-panel">
+
+            <div class="login-card">
+
+                <a href="../index.html" class="mobile-brand">
+                    KOKOBEADS
+                </a>
+
+                <span class="eyebrow">WELCOME BACK</span>
+
+                <h2>Administrator Login</h2>
+
+                <p class="login-description">
+                    Sign in to access your store management dashboard.
+                </p>
+
+                <form id="adminLoginForm">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your administrator email"
+                            autocomplete="username"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="password-wrapper">
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Enter your password"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                id="togglePassword"
+                                aria-label="Show password"
+                            >
+                                SHOW
+                            </button>
+                        </div>
+                    </div>
+
+                    <div
+                        id="loginMessage"
+                        class="login-message"
+                        role="alert"
+                        aria-live="polite"
+                    ></div>
+
+                    <button
+                        type="submit"
+                        id="loginButton"
+                        class="login-button"
+                    >
+                        <span id="loginButtonText">SIGN IN TO DASHBOARD</span>
+                    </button>
+
+                </form>
+
+                <a href="../index.html" class="back-link">
+                    ← Return to KOKOBEADS Store
+                </a>
+
+            </div>
+
+            <footer class="login-footer">
+                © <span id="currentYear"></span> KOKOBEADS. All rights reserved.
+            </footer>
+
+        </section>
+
+    </main>
+
+    <script src="../js/admin/login.js"></script>
+</body>
+</html>

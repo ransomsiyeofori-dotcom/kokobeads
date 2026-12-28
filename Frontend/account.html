@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Manage your KOKOBEADS customer account.">
+
+    <meta name="google-client-id" content="180743183226-rirkcbopq2gm60iclt9hn9rgs0v755p9.apps.googleusercontent.com">
+
+    <title>My Account | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/customer-auth.css">
+    <link rel="stylesheet" href="css/customer-account.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+
+<body class="customer-auth-page">
+
+    <div class="announcement-bar">
+        BEAUTY IN EVERY BEAD — WELCOME TO KOKOBEADS
+    </div>
+
+    <header class="header">
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <div class="account-header-actions">
+                <a href="shop.html">CONTINUE SHOPPING</a>
+                <button id="customerLogoutButton" type="button">LOG OUT</button>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="customer-account-main">
+
+        <section class="account-welcome">
+            <span class="eyebrow">YOUR PERSONAL SPACE</span>
+
+            <h1>Welcome back, <span id="customerName">...</span></h1>
+
+            <p>
+                Manage your account and enjoy your KOKOBEADS
+                shopping experience.
+            </p>
+        </section>
+
+        <section class="account-content">
+
+            <div class="account-panel">
+
+                <div class="account-panel-heading">
+                    <div>
+                        <span class="eyebrow">ACCOUNT DETAILS</span>
+                        <h2>Personal Information</h2>
+                    </div>
+
+                    <span class="account-icon">✦</span>
+                </div>
+
+                <div class="account-detail">
+                    <span>Full name</span>
+                    <strong id="accountFullName">Loading...</strong>
+                </div>
+
+                <div class="account-detail">
+                    <span>Email address</span>
+                    <strong id="accountEmail">Loading...</strong>
+                </div>
+
+                <div class="account-detail">
+                    <span>Phone number</span>
+                    <strong id="accountPhone">Not provided</strong>
+                </div>
+
+            </div>
+
+            <div class="account-panel account-social-panel">
+                <div class="account-panel-heading">
+                    <div>
+                        <span class="eyebrow">CONNECTED ACCOUNTS</span>
+                        <h2>Social Sign-In</h2>
+                    </div>
+                    <span class="account-icon">✦</span>
+                </div>
+
+                <p>Connect your Google account to make signing in to KOKOBEADS easier.</p>
+
+                <div id="googleLinkStatus" class="google-link-status">
+                    Checking Google connection...
+                </div>
+
+                <div id="linkGoogleButton" class="google-link-button"></div>
+            </div>
+
+            <div class="account-panel account-orders-panel">
+
+                <div class="account-panel-heading">
+                    <div>
+                        <span class="eyebrow">YOUR PURCHASES</span>
+                        <h2>Order History</h2>
+                    </div>
+
+                    <span class="account-icon">♡</span>
+                </div>
+
+                <p>
+                    Your order history will appear here once
+                    you start shopping with KOKOBEADS.
+                </p>
+
+                <a href="shop.html" class="account-shop-button">
+                    EXPLORE OUR COLLECTION
+                </a>
+
+            </div>
+
+        </section>
+
+        <p id="accountMessage" class="account-message" role="status"></p>
+
+    </main>
+
+    <footer class="auth-page-footer">
+        <a href="index.html">KOKOBEADS</a>
+        <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+    </footer>
+
+    <script src="js/customer-account.js"></script>
+
+    <script src="js/floating-nav.js"></script>
+
+</body>
+</html>

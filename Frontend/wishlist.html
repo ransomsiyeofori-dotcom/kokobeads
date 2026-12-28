@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Your favourite handcrafted African bead jewellery, saved in one place.">
+
+    <title>My Wishlist | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/wishlist.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>HANDCRAFTED WITH LOVE · MADE TO MAKE YOU SHINE</p>
+    </div>
+
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+                <a href="about.html">Our Story</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">
+                    BAG <span id="cartCount">0</span>
+                </a>
+                <a href="login.html" class="account-link">ACCOUNT</a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- WISHLIST HERO -->
+    <section class="wishlist-hero">
+
+        <div class="wishlist-hero-content">
+
+            <span class="section-eyebrow">YOUR PERSONAL COLLECTION</span>
+
+            <h1>Your Wishlist</h1>
+
+            <p>
+                Keep the pieces you love close until you're ready to make them yours.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREADCRUMB -->
+    <div class="wishlist-breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span>/</span>
+
+        <span>Wishlist</span>
+
+    </div>
+
+
+    <!-- WISHLIST CONTENT -->
+    <main class="wishlist-main">
+
+        <section class="wishlist-section">
+
+            <div class="wishlist-section-heading">
+
+                <div>
+                    <span class="section-eyebrow">SAVED WITH LOVE</span>
+                    <h2>Your Favourite Pieces</h2>
+                </div>
+
+                <span id="wishlistCount">0 ITEMS</span>
+
+            </div>
+
+
+            <!-- PRODUCTS APPEAR HERE -->
+            <div id="wishlistItems" class="wishlist-items">
+
+                <div class="wishlist-loading">
+                    Loading your wishlist...
+                </div>
+
+            </div>
+
+
+            <a href="shop.html" class="wishlist-continue-shopping">
+                <span>←</span>
+                EXPLORE THE COLLECTION
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    KOKOBEADS
+                    <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+                </a>
+
+                <p>
+                    Beautifully handcrafted bead jewellery inspired by
+                    African beauty, culture and timeless elegance.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>SHOP</h3>
+
+                <a href="shop.html">All Products</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>INFORMATION</h3>
+
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="account.html">My Account</a>
+                <a href="cart.html">Shopping Bag</a>
+                <a href="admin/login.html" class="admin-access-link">Administrator Access</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>Have questions? We'd love to hear from you.</p>
+
+                <a href="contact.html">Contact Kokobeads →</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> KOKOBEADS.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <p>BEAUTIFULLY BEADED. UNIQUELY YOU.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/wishlist-page.js"></script>
+    <script src="js/floating-nav.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1361 @@
+/* =====================================
+   KOKOBEADS DESIGN SYSTEM
+===================================== */
+
+:root {
+    --pink: #eac6ce;
+    --pink-dark: #dcaeb9;
+    --cream: #fbf7f1;
+    --white: #ffffff;
+    --gold: #c5a46d;
+    --brown: #49352e;
+    --text: #66534a;
+    --light-brown: #90766b;
+
+    --heading-font: "Playfair Display", serif;
+    --body-font: "DM Sans", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    color: var(--brown);
+    background: var(--cream);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.section-padding {
+    padding: 100px 7%;
+}
+
+
+/* ANNOUNCEMENT */
+
+.announcement-bar {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 10px 15px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+
+/* HEADER */
+
+.header {
+    background: var(--pink);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    min-height: 85px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+    flex-shrink: 0;
+}
+
+.logo span {
+    font-family: var(--body-font);
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    margin-top: 5px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.navigation a {
+    font-size: 11px;
+    font-weight: 600;
+    transition: color .3s;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #fff;
+}
+
+.header-actions {
+    display: flex;
+    gap: 18px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+#cartCount {
+    background: var(--brown);
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: transparent;
+    color: var(--brown);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+
+/* HERO */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 650px;
+    background: var(--pink);
+}
+
+.hero-content {
+    padding: 100px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.eyebrow {
+    color: var(--light-brown);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(42px, 5vw, 67px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 25px 0;
+}
+
+.hero h1 span,
+.heritage-content h2 span {
+    color: #a87969;
+    display: block;
+    font-style: italic;
+}
+
+.hero-content > p {
+    max-width: 460px;
+    color: var(--text);
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.primary-button,
+.secondary-button {
+    padding: 15px 25px;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.primary-button {
+    background: var(--brown);
+    color: white;
+}
+
+.primary-button:hover {
+    background: var(--gold);
+    color: var(--brown);
+}
+
+.secondary-button {
+    border: 1px solid var(--brown);
+}
+
+.secondary-button:hover {
+    background: white;
+}
+
+.hero-note {
+    margin-top: 65px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--light-brown);
+}
+
+.hero-image {
+    position: relative;
+    min-height: 650px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    height: 100%;
+    min-height: 650px;
+}
+
+.image-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 25px;
+    right: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-shadow: 0 1px 5px #333;
+}
+
+
+/* BRAND INTRO */
+
+.brand-intro {
+    min-height: 160px;
+    background: var(--cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    padding: 35px 10%;
+    text-align: center;
+}
+
+.brand-intro p {
+    font-family: var(--heading-font);
+    font-size: 25px;
+    max-width: 650px;
+}
+
+.brand-intro span {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 55px;
+}
+
+.section-heading h2,
+.newsletter-section h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+
+/* CATEGORY GRID */
+
+.categories {
+    background: var(--white);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    height: 430px;
+    position: relative;
+    overflow: hidden;
+    background: var(--pink);
+}
+
+.category-card img {
+    height: 100%;
+    transition: transform .6s;
+}
+
+.category-card:hover img {
+    transform: scale(1.07);
+}
+
+.category-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 25px;
+    color: white;
+    background: linear-gradient(
+        transparent 35%,
+        rgba(40, 25, 20, .75)
+    );
+}
+
+.category-overlay > span {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.category-overlay h3 {
+    font-family: var(--heading-font);
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.category-overlay p {
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+
+/* FEATURED PRODUCTS */
+
+.featured-section {
+    background: var(--cream);
+}
+
+.products-placeholder {
+    max-width: 650px;
+    margin: auto;
+    padding: 65px 25px;
+    text-align: center;
+    background: var(--white);
+    border: 1px solid #eadbd2;
+}
+
+.placeholder-decoration {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.products-placeholder h3 {
+    font-family: var(--heading-font);
+    font-size: 27px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.products-placeholder p {
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    border-bottom: 1px solid var(--gold);
+    padding-bottom: 5px;
+}
+
+
+/* HERITAGE */
+
+.heritage-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--pink);
+    min-height: 560px;
+}
+
+.heritage-image img {
+    height: 100%;
+    min-height: 560px;
+}
+
+.heritage-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 75px 12%;
+}
+
+.heritage-content h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 4vw, 49px);
+    line-height: 1.3;
+    font-weight: 500;
+    margin: 20px 0;
+}
+
+.heritage-content p {
+    font-size: 13px;
+    color: var(--text);
+    margin-bottom: 30px;
+}
+
+
+/* BENEFITS */
+
+.why-section {
+    background: var(--white);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    text-align: center;
+}
+
+.benefit-card {
+    padding: 35px 25px;
+    border: 1px solid #eadbd2;
+}
+
+.benefit-card > span {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.benefit-card h3 {
+    font-family: var(--heading-font);
+    font-size: 23px;
+    margin: 15px 0;
+}
+
+.benefit-card p {
+    color: var(--text);
+    font-size: 12px;
+}
+
+
+/* NEWSLETTER */
+
+.newsletter-section {
+    background: var(--pink);
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.newsletter-section > p {
+    font-size: 13px;
+    color: var(--text);
+    margin: 15px 0 30px;
+}
+
+.newsletter-section form {
+    display: flex;
+    max-width: 500px;
+    margin: auto;
+    background: white;
+}
+
+.newsletter-section input {
+    flex: 1;
+    min-width: 0;
+    padding: 16px;
+    border: none;
+    outline: none;
+    font-size: 12px;
+}
+
+.newsletter-section button {
+    padding: 15px 22px;
+    background: var(--brown);
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.newsletter-message {
+    min-height: 20px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--brown);
+    color: white;
+    padding: 75px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 45px;
+    padding-bottom: 55px;
+}
+
+.footer-brand .logo {
+    color: var(--pink);
+}
+
+.footer-brand p,
+.footer-column p {
+    font-size: 12px;
+    color: #d4c5bd;
+    margin-top: 20px;
+    max-width: 260px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-column h3 {
+    color: var(--pink);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.footer-column a {
+    font-size: 12px;
+    color: #e0d4ce;
+    transition: color .3s;
+}
+
+.footer-column a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid #705d54;
+    padding-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #d4c5bd;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+    }
+
+    .header-container {
+        gap: 12px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 800px) {
+
+    .header-container {
+        min-height: 75px;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    .navigation {
+        display: none;
+        width: 100%;
+        order: 4;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 0;
+        border-top: 1px solid rgba(73, 53, 46, .15);
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        font-size: 13px;
+        padding: 7px 0;
+    }
+
+    .header-actions {
+        margin-left: auto;
+    }
+
+    .account-link {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-content {
+        padding: 75px 8%;
+    }
+
+    .hero-image,
+    .hero-image img {
+        min-height: 430px;
+        height: 430px;
+    }
+
+    .heritage-section {
+        grid-template-columns: 1fr;
+    }
+
+    .heritage-image img {
+        min-height: 400px;
+        height: 400px;
+    }
+
+    .heritage-content {
+        padding: 65px 8%;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .announcement-bar {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .logo span {
+        font-size: 7px;
+    }
+
+    .hero-content {
+        padding: 48px 7% 35px;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+        margin: 17px 0;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+        margin-bottom: 23px;
+    }
+
+    .hero-buttons {
+        gap: 10px;
+    }
+
+    .primary-button,
+    .secondary-button {
+        padding: 13px 16px;
+        font-size: 9px;
+    }
+
+    .hero-note {
+        margin-top: 30px;
+    }
+
+    .hero-image,
+    .hero-image img {
+        min-height: 340px;
+        height: 340px;
+    }
+
+    .brand-intro {
+        padding: 35px 7%;
+        gap: 15px;
+    }
+
+    .brand-intro p {
+        font-size: 20px;
+    }
+
+    .section-padding {
+        padding: 70px 6%;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .category-card {
+        height: 290px;
+    }
+
+    .category-overlay {
+        padding: 12px;
+    }
+
+    .category-overlay h3 {
+        font-size: 21px;
+    }
+
+    .category-overlay p {
+        font-size: 9px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-section form {
+        flex-direction: column;
+        gap: 5px;
+        background: transparent;
+    }
+
+    .newsletter-section input,
+    .newsletter-section button {
+        width: 100%;
+        min-height: 50px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 2;
+    }
+
+}
+
+/* =========================================
+   KOKOBEADS RESPONSIVE MOBILE NAVIGATION
+========================================= */
+
+.mobile-menu-toggle {
+    display: none;
+    width: 42px;
+    height: 42px;
+    padding: 9px;
+    border: 1px solid #e8d8d0;
+    background: transparent;
+    cursor: pointer;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    z-index: 1002;
+}
+
+.mobile-menu-toggle span {
+    display: block;
+    width: 21px;
+    height: 2px;
+    background: var(--brown);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.mobile-menu-toggle.active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-toggle.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-toggle.active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 900px) {
+
+    .header-container {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    .mobile-menu-toggle {
+        display: flex;
+        margin-left: auto;
+    }
+
+    .main-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding: 20px;
+        background: var(--white);
+        border-top: 1px solid #eadfdc;
+        box-shadow: 0 12px 25px rgba(60, 35, 25, 0.10);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        z-index: 1001;
+    }
+
+    .main-navigation.open {
+        display: flex;
+    }
+
+    .main-navigation a {
+        display: block;
+        padding: 15px 8px;
+        border-bottom: 1px solid #f0e6e1;
+        font-size: 13px;
+    }
+
+    .header-actions {
+        flex-shrink: 0;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .brand-name {
+        font-size: 21px;
+    }
+
+    .brand-tagline {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .mobile-menu-toggle {
+        width: 38px;
+        height: 38px;
+    }
+
+    .cart-link {
+        font-size: 10px;
+    }
+
+}
+
+
+/* DISCREET ADMINISTRATOR ACCESS */
+.footer-column .admin-access-link {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: #c5a46d;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    opacity: 0.8;
+}
+
+.footer-column .admin-access-link:hover {
+    color: #eac6ce;
+    opacity: 1;
+}
+
+/* =========================================
+   KOKOBEADS HOMEPAGE PRODUCT COLLECTION
+========================================= */
+
+.homepage-products {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.homepage-product-card {
+    background: #fff;
+    border: 1px solid #eee4dc;
+    overflow: hidden;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.homepage-product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(73, 53, 46, .10);
+}
+
+.homepage-product-image {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+    background: #f4eae5;
+}
+
+.homepage-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.homepage-product-card:hover .homepage-product-image img {
+    transform: scale(1.06);
+}
+
+.homepage-product-info {
+    padding: 20px 17px;
+}
+
+.homepage-product-category {
+    color: var(--light-brown);
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+}
+
+.homepage-product-info h3 {
+    margin: 9px 0;
+    font-family: var(--heading-font);
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.homepage-product-price {
+    color: var(--brown);
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.homepage-product-button {
+    display: block;
+    width: 100%;
+    padding: 13px 10px;
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    transition: background .3s ease;
+}
+
+.homepage-product-button:hover {
+    background: var(--gold);
+    color: var(--brown);
+}
+
+.homepage-products-loading,
+.homepage-products-empty {
+    grid-column: 1 / -1;
+    padding: 55px 20px;
+    background: white;
+    text-align: center;
+    color: var(--text);
+}
+
+.homepage-products-loading span,
+.homepage-products-empty span {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.homepage-products-loading p,
+.homepage-products-empty p {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.featured-shop-link {
+    margin-top: 40px;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .homepage-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+@media (max-width: 550px) {
+    .homepage-products {
+        gap: 12px;
+    }
+
+    .homepage-product-image {
+        height: 210px;
+    }
+
+    .homepage-product-info {
+        padding: 14px 11px;
+    }
+
+    .homepage-product-info h3 {
+        font-size: 16px;
+    }
+
+    .homepage-product-price {
+        font-size: 13px;
+    }
+
+    .homepage-product-button {
+        font-size: 9px;
+        padding: 12px 5px;
+    }
+}
+
+
+/* =========================================
+   KOKOBEADS LUXURY WAIST BEADS HERO
+========================================= */
+
+.hero {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    min-height: 650px;
+    background: #f5dce1;
+    overflow: hidden;
+}
+
+.hero-content {
+    padding: 75px 8% 75px 11%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+    z-index: 2;
+    background: linear-gradient(120deg, #f8e5e8, #f3d7dd);
+}
+
+.hero .eyebrow {
+    color: #98705f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(43px, 5vw, 68px);
+    line-height: 1.12;
+    font-weight: 500;
+    color: #49352e;
+    margin: 15px 0 8px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #a87969;
+    font-style: italic;
+}
+
+.hero-brand-line {
+    font-family: var(--heading-font);
+    color: #49352e;
+    font-size: clamp(25px, 3vw, 38px);
+    font-weight: 400;
+    font-style: italic;
+    margin-bottom: 22px;
+}
+
+.hero-content > p {
+    max-width: 430px;
+    color: #66534a;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero .primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 165px;
+    padding: 17px 27px;
+    background: #49352e;
+    border: 1px solid #c5a46d;
+    border-radius: 3px;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: background .3s ease, color .3s ease;
+}
+
+.hero .primary-button:hover {
+    background: #c5a46d;
+    color: #49352e;
+}
+
+.hero-note {
+    margin-top: 48px;
+    color: #98705f;
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+.hero-image {
+    position: relative;
+    min-height: 650px;
+    height: 100%;
+    overflow: hidden;
+    background: #f2dce0;
+}
+
+.hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 650px;
+    object-fit: cover;
+    object-position: 82% center;
+}
+
+.hero-image .image-caption {
+    display: none;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        min-height: 540px;
+    }
+
+    .hero-content {
+        padding: 55px 7%;
+    }
+
+    .hero-image,
+    .hero-image img {
+        min-height: 540px;
+    }
+
+    .hero h1 {
+        font-size: clamp(36px, 5vw, 48px);
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .hero-content {
+        padding: 55px 7% 38px;
+        text-align: center;
+        align-items: center;
+    }
+
+    .hero .eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    .hero h1 {
+        font-size: clamp(39px, 10vw, 49px);
+        margin: 12px 0 5px;
+    }
+
+    .hero-brand-line {
+        font-size: 29px;
+        margin-bottom: 16px;
+    }
+
+    .hero-content > p {
+        max-width: 360px;
+        font-size: 13px;
+        line-height: 1.8;
+        margin-bottom: 23px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-note {
+        margin-top: 27px;
+        font-size: 8px;
+    }
+
+    .hero-image {
+        height: 390px;
+        min-height: 390px;
+    }
+
+    .hero-image img {
+        height: 390px;
+        min-height: 390px;
+        object-position: 82% center;
+    }
+}
+
+
+/* =========================================
+   KOKOBEADS — PREMIUM CUSTOMER FAVOURITES
+========================================= */
+
+.featured-section {
+    background: #fbf6f1;
+}
+
+.featured-section .section-heading {
+    margin-bottom: 15px;
+}
+
+.featured-section .section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 500;
+    color: var(--brown);
+    margin: 12px 0;
+}
+
+.featured-section .section-heading p {
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.9;
+    color: var(--light-brown);
+}
+
+.homepage-products {
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.homepage-product-card {
+    background: #fff;
+    border: 1px solid #eee2d8;
+    box-shadow: 0 5px 20px rgba(73, 53, 46, 0.035);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.homepage-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 35px rgba(73, 53, 46, 0.10);
+}
+
+.homepage-product-image {
+    display: block;
+    height: 300px;
+    background: #f4e9e3;
+}
+
+.homepage-product-image img {
+    object-fit: cover;
+    transition: transform .6s ease;
+}
+
+.homepage-product-info {
+    padding: 22px 19px 25px;
+    text-align: center;
+}
+
+.homepage-product-category {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #a98255;
+}
+
+.homepage-product-info h3 {
+    font-size: 20px;
+    line-height: 1.4;
+    margin: 11px 0;
+    color: var(--brown);
+}
+
+.homepage-product-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: #9b7448;
+    margin: 0;
+}
+
+@media (max-width: 550px) {
+    .homepage-products {
+        gap: 13px;
+    }
+
+    .homepage-product-image {
+        height: 205px;
+    }
+
+    .homepage-product-info {
+        padding: 15px 9px 18px;
+    }
+
+    .homepage-product-info h3 {
+        font-size: 16px;
+    }
+
+    .homepage-product-price {
+        font-size: 14px;
+    }
+}
+

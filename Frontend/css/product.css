@@ -1,0 +1,948 @@
+/* =====================================
+   KOKOBEADS PRODUCT DETAILS
+   Premium African Jewellery Boutique
+===================================== */
+
+
+/* BREADCRUMB */
+
+.product-breadcrumb {
+    padding: 25px 7%;
+    background: var(--white);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+.product-breadcrumb a {
+    color: var(--brown);
+    text-decoration: none;
+}
+
+.product-breadcrumb span {
+    margin: 0 10px;
+    color: var(--gold);
+}
+
+
+/* PRODUCT SECTION */
+
+.product-detail-section {
+    padding: 65px 7% 100px;
+    min-height: 500px;
+}
+
+.product-detail-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 75px;
+    max-width: 1250px;
+    margin: auto;
+}
+
+
+/* PRODUCT GALLERY */
+
+.product-gallery {
+    width: 100%;
+}
+
+.main-product-image {
+    height: 600px;
+    background: #f0e2dc;
+    overflow: hidden;
+}
+
+.main-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-thumbnails {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.product-thumbnail {
+    width: 85px;
+    height: 90px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: .3s;
+}
+
+.product-thumbnail:hover,
+.product-thumbnail.active {
+    border-color: var(--gold);
+}
+
+
+/* PRODUCT INFORMATION */
+
+.product-information {
+    padding: 20px 0;
+}
+
+.product-information h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(35px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.detail-price {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.product-divider {
+    height: 1px;
+    background: #e5d7ce;
+    margin: 25px 0;
+}
+
+.detail-description {
+    color: var(--text);
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 30px;
+}
+
+
+/* PRODUCT OPTIONS */
+
+.product-option {
+    margin-bottom: 25px;
+}
+
+.product-option label,
+.quantity-section > label {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.product-option select {
+    width: 100%;
+    padding: 15px;
+    background: white;
+    border: 1px solid #e4d5cc;
+    color: var(--brown);
+    outline: none;
+    font-size: 12px;
+}
+
+.product-option select:focus {
+    border-color: var(--gold);
+}
+
+
+/* QUANTITY */
+
+.quantity-section {
+    margin: 30px 0;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    border: 1px solid #e2d3ca;
+    background: white;
+}
+
+.quantity-control button {
+    width: 45px;
+    height: 45px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 20px;
+    color: var(--brown);
+    transition: .3s;
+}
+
+.quantity-control button:hover {
+    background: var(--pink);
+}
+
+.quantity-control input {
+    width: 55px;
+    height: 45px;
+    text-align: center;
+    border: none;
+    outline: none;
+    color: var(--brown);
+    font-size: 13px;
+}
+
+
+/* ADD TO CART */
+
+.detail-add-button {
+    width: 100%;
+    padding: 19px;
+    border: none;
+    background: var(--brown);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.detail-add-button:hover {
+    background: var(--gold);
+    color: var(--brown);
+}
+
+.detail-add-button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+.product-message {
+    min-height: 25px;
+    font-size: 12px;
+    color: #547a4c;
+    margin-top: 12px;
+}
+
+
+/* EXTRA INFORMATION */
+
+.product-extra-info {
+    border-top: 1px solid #e5d7ce;
+    margin-top: 30px;
+    padding-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.product-extra-info div {
+    font-size: 12px;
+    color: var(--text);
+}
+
+.product-extra-info span {
+    color: var(--gold);
+    margin-right: 10px;
+}
+
+
+/* LOADING */
+
+.product-loading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.product-spinner {
+    width: 40px;
+    height: 40px;
+    border: 3px solid #eadbd2;
+    border-top-color: var(--gold);
+    border-radius: 50%;
+    animation: productSpin .8s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes productSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* ERROR */
+
+.product-error {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.product-error > span {
+    font-size: 40px;
+    color: var(--gold);
+}
+
+.product-error h2 {
+    font-family: var(--heading-font);
+    font-size: 35px;
+    margin: 15px 0;
+}
+
+.product-error p {
+    color: var(--text);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.product-error[hidden],
+.product-detail-grid[hidden],
+.product-option[hidden] {
+    display: none;
+}
+
+
+/* BRAND MESSAGE */
+
+.product-story {
+    background: var(--pink);
+    text-align: center;
+    padding: 85px 20px;
+}
+
+.product-story h2 {
+    font-family: var(--heading-font);
+    font-size: 38px;
+    font-weight: 500;
+    margin: 15px 0;
+}
+
+.product-story p {
+    max-width: 600px;
+    margin: auto;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+
+/* RESPONSIVENESS */
+
+@media(max-width: 900px) {
+
+    .product-detail-grid {
+        gap: 35px;
+    }
+
+    .main-product-image {
+        height: 450px;
+    }
+
+}
+
+
+@media(max-width: 650px) {
+
+    .product-detail-section {
+        padding: 35px 6% 65px;
+    }
+
+    .product-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .main-product-image {
+        height: 430px;
+    }
+
+    .product-information {
+        padding: 0;
+    }
+
+    .product-information h1 {
+        font-size: 35px;
+    }
+
+    .product-story h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+@media(max-width: 400px) {
+
+    .main-product-image {
+        height: 340px;
+    }
+
+    .product-thumbnail {
+        width: 65px;
+        height: 70px;
+    }
+
+}
+/* =====================================
+   KOKOBEADS PREMIUM PRODUCT GALLERY
+===================================== */
+
+.product-detail-section {
+    background: #fcf9f6;
+}
+
+.product-detail-grid {
+    max-width: 1320px;
+    gap: 65px;
+    align-items: start;
+}
+
+.product-gallery {
+    position: sticky;
+    top: 25px;
+}
+
+.main-product-image {
+    height: 620px;
+    background: #f3e9e3;
+    border: 1px solid #eee2da;
+    box-shadow: 0 12px 35px rgba(70, 42, 30, 0.06);
+}
+
+.main-product-image img {
+    transition: transform .6s ease;
+}
+
+.main-product-image:hover img {
+    transform: scale(1.035);
+}
+
+.product-thumbnails {
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.product-thumbnail {
+    width: 88px;
+    height: 95px;
+    border: 2px solid transparent;
+    background: #f3e9e3;
+    opacity: .78;
+    transition: all .3s ease;
+}
+
+.product-thumbnail:hover,
+.product-thumbnail.active {
+    border-color: #b99559;
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 900px) {
+    .product-gallery {
+        position: static;
+    }
+
+    .main-product-image {
+        height: 480px;
+    }
+}
+
+@media (max-width: 650px) {
+    .product-detail-grid {
+        gap: 30px;
+    }
+
+    .main-product-image {
+        height: 430px;
+    }
+
+    .product-thumbnail {
+        width: 72px;
+        height: 78px;
+    }
+}
+
+@media (max-width: 400px) {
+    .main-product-image {
+        height: 340px;
+    }
+}
+
+
+/* =====================================
+   KOKOBEADS PREMIUM PRODUCT INFORMATION
+===================================== */
+
+.product-information {
+    padding: 25px 0;
+}
+
+.product-category {
+    color: #b18b50;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.product-information h1 {
+    color: #493126;
+    font-family: var(--heading-font);
+    font-size: clamp(36px, 4vw, 52px);
+    font-weight: 500;
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.detail-price {
+    color: #9c7545;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+
+.product-divider {
+    background: #e9ddd4;
+    margin: 28px 0;
+}
+
+.detail-description {
+    color: #75665e;
+    font-size: 14px;
+    line-height: 2.1;
+    margin-bottom: 35px;
+}
+
+.product-option {
+    margin-bottom: 28px;
+}
+
+.product-option label,
+.quantity-section > label {
+    color: #493126;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.product-option select {
+    min-height: 52px;
+    padding: 15px 17px;
+    border: 1px solid #e7d8ce;
+    border-radius: 2px;
+    background-color: #fff;
+    font-family: inherit;
+    transition: border-color .3s ease;
+}
+
+.product-option select:hover,
+.product-option select:focus {
+    border-color: #b99559;
+}
+
+.quantity-section {
+    margin: 32px 0;
+}
+
+.quantity-control {
+    border-color: #e7d8ce;
+}
+
+.quantity-control button {
+    width: 48px;
+    height: 48px;
+}
+
+.quantity-control button:hover {
+    background: #f5eae5;
+}
+
+.quantity-control input {
+    width: 60px;
+    height: 48px;
+    background: transparent;
+}
+
+.detail-add-button {
+    min-height: 58px;
+    background: #493126;
+    font-family: inherit;
+    letter-spacing: 2.5px;
+    transition: background .3s ease, transform .3s ease;
+}
+
+.detail-add-button:hover:not(:disabled) {
+    background: #a98752;
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+.product-message {
+    line-height: 1.7;
+}
+
+.product-extra-info {
+    margin-top: 35px;
+    padding-top: 28px;
+    gap: 18px;
+}
+
+.product-extra-info div {
+    color: #75665e;
+    font-size: 12px;
+    letter-spacing: .2px;
+}
+
+.product-extra-info span {
+    color: #b99559;
+}
+
+@media (max-width: 650px) {
+    .product-information {
+        padding: 5px 0;
+    }
+
+    .product-information h1 {
+        font-size: 36px;
+    }
+
+    .detail-price {
+        font-size: 25px;
+    }
+}
+
+
+/* =====================================
+   PRODUCT STOCK AVAILABILITY
+===================================== */
+
+.product-stock-status {
+    display: inline-flex;
+    align-items: center;
+    margin-top: 12px;
+    padding: 9px 13px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .5px;
+}
+
+.product-stock-status[hidden] {
+    display: none;
+}
+
+.product-stock-status.in-stock {
+    color: #39734c;
+    background: #edf6ef;
+}
+
+.product-stock-status.low-stock {
+    color: #a36b22;
+    background: #fbf2e3;
+}
+
+.product-stock-status.out-of-stock {
+    color: #a44343;
+    background: #faeded;
+}
+
+
+/* =====================================
+   PREMIUM PURCHASE EXPERIENCE
+===================================== */
+
+.quantity-control {
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(70, 42, 30, 0.03);
+}
+
+.quantity-control button {
+    font-weight: 400;
+    font-size: 22px;
+}
+
+.quantity-control button:active {
+    background: #eadbd2;
+}
+
+.quantity-control input {
+    font-weight: 600;
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.quantity-control input::-webkit-inner-spin-button,
+.quantity-control input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.detail-add-button {
+    border-radius: 2px;
+    position: relative;
+    overflow: hidden;
+}
+
+.detail-add-button:focus-visible,
+.quantity-control button:focus-visible {
+    outline: 2px solid #b99559;
+    outline-offset: 3px;
+}
+
+.detail-add-button:disabled {
+    background: #a99b93;
+    color: #fff;
+    opacity: .75;
+}
+
+.product-message {
+    padding: 0;
+    font-weight: 600;
+}
+
+.product-extra-info {
+    background: #fff;
+    border: 1px solid #eee3dc;
+    padding: 25px;
+    border-radius: 3px;
+}
+
+.product-extra-info div {
+    display: flex;
+    align-items: center;
+    line-height: 1.6;
+}
+
+.product-extra-info span {
+    font-size: 16px;
+}
+
+@media (max-width: 650px) {
+    .detail-add-button {
+        min-height: 58px;
+        font-size: 10px;
+    }
+
+    .product-extra-info {
+        padding: 20px;
+    }
+}
+
+
+/* =====================================
+   PREMIUM PRODUCT IMAGE GALLERY
+===================================== */
+
+.product-thumbnails {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 12px;
+    padding: 4px 2px 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #b99559 #f3e9e3;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+}
+
+.product-thumbnail {
+    flex: 0 0 88px;
+    scroll-snap-align: start;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.product-thumbnail.active {
+    border: 2px solid #b99559;
+    opacity: 1;
+}
+
+.main-product-image {
+    position: relative;
+}
+
+.main-product-image img {
+    display: block;
+    cursor: zoom-in;
+}
+
+@media (max-width: 650px) {
+    .product-thumbnails {
+        gap: 10px;
+        padding-bottom: 14px;
+    }
+
+    .product-thumbnail {
+        flex-basis: 75px;
+        height: 80px;
+    }
+}
+
+
+
+/* =====================================
+   KOKOBEADS RELATED PRODUCTS
+===================================== */
+
+.related-products-section {
+    padding: 85px 7% 100px;
+    background: #fbf6f1;
+}
+
+.related-products-section .section-heading {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.related-products-section .section-heading h2 {
+    font-family: var(--heading-font);
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 500;
+    color: var(--brown);
+    margin: 12px 0;
+}
+
+.related-products-section .section-heading p {
+    max-width: 520px;
+    margin: 0 auto;
+    line-height: 1.9;
+    color: var(--light-brown);
+}
+
+.related-products-grid {
+    max-width: 1250px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.related-products-section[hidden] {
+    display: none;
+}
+
+@media (max-width: 900px) {
+    .related-products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .related-products-section {
+        padding: 65px 5% 75px;
+    }
+
+    .related-products-grid {
+        gap: 13px;
+    }
+}
+
+
+
+/* =====================================
+   PRODUCT PREVIEW — RESPONSIVE OVERFLOW FIX
+===================================== */
+
+.product-detail-section {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: clip;
+}
+
+.product-detail-grid {
+    width: 100%;
+    max-width: 1320px;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: clamp(25px, 4vw, 65px);
+    box-sizing: border-box;
+}
+
+.product-gallery,
+.product-information {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+.main-product-image {
+    width: 100%;
+    max-width: 100%;
+    height: clamp(350px, 48vw, 580px);
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.main-product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+
+.main-product-image:hover img {
+    transform: none;
+}
+
+.product-thumbnails {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+@media (max-width: 650px) {
+    .product-detail-section {
+        padding: 30px 5% 60px;
+    }
+
+    .product-detail-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .product-gallery,
+    .product-information {
+        width: 100%;
+    }
+
+    .main-product-image {
+        height: clamp(300px, 100vw, 420px);
+    }
+}
+
+@media (max-width: 400px) {
+    .main-product-image {
+        height: 320px;
+    }
+}
+
+
+/* PRODUCT PAGE WISHLIST BUTTON */
+
+.product-wishlist-button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid #dcaeb9;
+    color: #90766b;
+    font-family: var(--body-font);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.product-wishlist-button:hover,
+.product-wishlist-button.is-saved {
+    background: #fbf0f2;
+    color: #c47d91;
+    border-color: #c47d91;
+}
+
+.product-wishlist-button:active {
+    transform: scale(0.98);
+}
+

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">KOKOBEADS</string>
+    <string name="title_activity_main">KOKOBEADS</string>
+    <string name="package_name">com.kokobeads.app</string>
+    <string name="custom_url_scheme">com.kokobeads.app</string>
+</resources>

@@ -1,0 +1,166 @@
+/* =====================================
+   KOKOBEADS FLOATING BOTTOM NAVIGATION
+===================================== */
+
+.floating-nav {
+    position: fixed;
+    left: 50%;
+    bottom: max(18px, env(safe-area-inset-bottom));
+    transform: translateX(-50%);
+    width: min(520px, calc(100% - 28px));
+    min-height: 70px;
+    padding: 9px 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 5px;
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid rgba(197, 164, 109, 0.28);
+    border-radius: 22px;
+    box-shadow: 0 8px 35px rgba(73, 53, 46, 0.17);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    z-index: 9999;
+}
+
+.floating-nav a {
+    flex: 1;
+    min-width: 0;
+    min-height: 52px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    border-radius: 15px;
+    color: #90766b;
+    font-family: var(--body-font);
+    font-size: 10px;
+    font-weight: 600;
+    transition: background .25s ease, color .25s ease;
+    position: relative;
+}
+
+.floating-nav a .nav-icon {
+    font-size: 20px;
+    line-height: 1.2;
+}
+
+.floating-nav a.active {
+    background: #fbf0f2;
+    color: #49352e;
+}
+
+.floating-nav a.active::after {
+    content: "";
+    position: absolute;
+    bottom: 3px;
+    width: 17px;
+    height: 3px;
+    border-radius: 5px;
+    background: #c5a46d;
+}
+
+.floating-nav a:active {
+    transform: scale(.95);
+}
+
+.floating-nav .nav-bag-count {
+    position: absolute;
+    top: 1px;
+    right: calc(50% - 21px);
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #c5a46d;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+body.has-floating-nav {
+    padding-bottom: 105px;
+}
+
+@media (min-width: 801px) {
+    .floating-nav {
+        bottom: 24px;
+    }
+}
+
+@media (max-width: 380px) {
+    .floating-nav {
+        width: calc(100% - 18px);
+        padding: 7px 5px;
+        min-height: 65px;
+    }
+
+    .floating-nav a {
+        font-size: 9px;
+    }
+
+    .floating-nav a .nav-icon {
+        font-size: 18px;
+    }
+}
+
+/* =====================================
+   PRODUCT WISHLIST BUTTON
+===================================== */
+
+.wishlist-button {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(197, 164, 109, 0.35);
+    border-radius: 50%;
+    background: #fff;
+    color: #90766b;
+    font-size: 23px;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.wishlist-button:hover {
+    background: #fbf0f2;
+    color: #c47d91;
+    border-color: #dcaeb9;
+}
+
+.wishlist-button.is-saved {
+    color: #c47d91;
+    background: #fbf0f2;
+}
+
+.wishlist-button:active {
+    transform: scale(0.9);
+}
+
+
+/* WISHLIST COUNTER BADGE */
+.floating-nav .nav-wishlist-count {
+    position: absolute;
+    top: 1px;
+    right: calc(50% - 21px);
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    background: #c47d91;
+    color: #fff;
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.floating-nav .nav-wishlist-count[hidden] {
+    display: none;
+}

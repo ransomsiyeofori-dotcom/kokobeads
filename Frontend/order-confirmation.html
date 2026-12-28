@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Your KOKOBEADS order confirmation.">
+    <title>Order Confirmation | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/order-confirmation.css">
+</head>
+
+<body class="confirmation-page">
+
+    <div class="announcement-bar">
+        HANDCRAFTED WITH LOVE · MADE TO MAKE YOU SHINE
+    </div>
+
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+            <a href="account.html" class="confirmation-account-link">MY ACCOUNT</a>
+        </div>
+    </header>
+
+    <main class="confirmation-main">
+
+        <section class="confirmation-card">
+
+            <div class="confirmation-icon">✓</div>
+
+            <span class="confirmation-eyebrow">THANK YOU FOR CHOOSING KOKOBEADS</span>
+
+            <h1>Your Order Request<br><span>Has Been Received.</span></h1>
+
+            <p class="confirmation-intro">
+                Thank you for shopping with us. Your order details
+                have been received and are being prepared for confirmation.
+            </p>
+
+            <div id="confirmationMessage" class="confirmation-message" role="status" aria-live="polite">
+                Retrieving your order details...
+            </div>
+
+            <div id="orderDetails" class="order-details" hidden>
+
+                <div class="order-reference">
+                    <span>ORDER NUMBER</span>
+                    <strong id="orderNumber">—</strong>
+                </div>
+
+                <div class="order-status-grid">
+                    <div>
+                        <span>ORDER STATUS</span>
+                        <strong id="orderStatus">—</strong>
+                    </div>
+                    <div>
+                        <span>PAYMENT STATUS</span>
+                        <strong id="paymentStatus">—</strong>
+                    </div>
+                </div>
+
+                <div class="confirmation-items-heading">
+                    <h2>Order Summary</h2>
+                </div>
+
+                <div id="confirmationItems" class="confirmation-items"></div>
+
+                <div class="confirmation-total-line">
+                    <span>Subtotal</span>
+                    <strong id="confirmationSubtotal">—</strong>
+                </div>
+
+                <div class="confirmation-total-line">
+                    <span>Delivery</span>
+                    <strong id="confirmationDelivery">To be confirmed</strong>
+                </div>
+
+                <div class="confirmation-grand-total">
+                    <span>Order Total</span>
+                    <strong id="confirmationTotal">—</strong>
+                </div>
+
+                <div class="confirmation-delivery-address">
+                    <h2>Delivery Information</h2>
+                    <p id="confirmationAddress"></p>
+                </div>
+
+                <div class="confirmation-payment-note">
+                    Payment has not yet been collected. Delivery charges
+                    and payment instructions will be confirmed before payment.
+                </div>
+
+            </div>
+
+            <div class="confirmation-actions">
+                <a href="shop.html" class="confirmation-primary-button">
+                    CONTINUE SHOPPING →
+                </a>
+                <a href="account.html" class="confirmation-secondary-button">
+                    VIEW MY ACCOUNT
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="checkout-footer">
+        <a href="index.html">KOKOBEADS</a>
+        <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+    </footer>
+
+    <script src="js/order-confirmation.js"></script>
+
+    <script src="js/floating-nav.js"></script>
+
+</body>
+</html>

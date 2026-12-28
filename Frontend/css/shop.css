@@ -1,0 +1,423 @@
+/* =====================================
+   KOKOBEADS SHOP PAGE
+===================================== */
+
+.shop-hero {
+    min-height: 350px;
+    background: var(--pink);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 9%;
+    position: relative;
+    overflow: hidden;
+}
+
+.shop-hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+.shop-hero h1 {
+    font-family: var(--heading-font);
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin: 18px 0;
+}
+
+.shop-hero h1 span {
+    display: block;
+    color: #a87969;
+    font-style: italic;
+}
+
+.shop-hero p {
+    color: var(--text);
+    font-size: 14px;
+    max-width: 480px;
+}
+
+.shop-breadcrumb {
+    margin-top: 35px;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.shop-breadcrumb span {
+    color: var(--gold);
+    padding: 0 10px;
+}
+
+.shop-hero-decoration {
+    font-size: 220px;
+    color: rgba(255,255,255,.25);
+    font-family: var(--heading-font);
+}
+
+
+/* CATEGORY FILTERS */
+
+.shop-categories {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 35px 5%;
+    background: var(--white);
+}
+
+.category-pill {
+    padding: 11px 23px;
+    border: 1px solid #e6d3ce;
+    border-radius: 30px;
+    font-size: 11px;
+    transition: .3s;
+}
+
+.category-pill:hover,
+.category-pill.active {
+    background: var(--brown);
+    color: white;
+    border-color: var(--brown);
+}
+
+
+/* SHOP HEADING */
+
+.shop-products {
+    background: var(--cream);
+}
+
+.shop-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 45px;
+}
+
+.shop-heading h2 {
+    font-family: var(--heading-font);
+    font-size: 38px;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.shop-heading p {
+    color: var(--text);
+    font-size: 12px;
+}
+
+.shop-controls {
+    display: flex;
+    gap: 12px;
+}
+
+.shop-controls input,
+.shop-controls select {
+    padding: 13px 15px;
+    background: white;
+    border: 1px solid #e7d8d0;
+    color: var(--brown);
+    outline: none;
+    font-size: 11px;
+    min-width: 175px;
+}
+
+.shop-controls input:focus,
+.shop-controls select:focus {
+    border-color: var(--gold);
+}
+
+
+/* PRODUCT GRID */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.shop-loading {
+    grid-column: 1 / -1;
+    min-height: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.loading-spinner {
+    width: 35px;
+    height: 35px;
+    border: 3px solid #eadbd2;
+    border-top-color: var(--gold);
+    border-radius: 50%;
+    animation: shopSpin .8s linear infinite;
+    margin-bottom: 15px;
+}
+
+@keyframes shopSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* PRODUCT CARDS */
+
+.product-card {
+    background: white;
+    position: relative;
+    overflow: hidden;
+    transition: transform .3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-image {
+    height: 290px;
+    position: relative;
+    overflow: hidden;
+    background: #f1e4df;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.06);
+}
+
+.product-details {
+    padding: 18px;
+}
+
+.product-category {
+    font-size: 9px;
+    color: var(--light-brown);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.product-details h3 {
+    font-family: var(--heading-font);
+    font-size: 19px;
+    font-weight: 500;
+    margin: 8px 0;
+}
+
+.product-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--brown);
+}
+
+.product-description {
+    font-size: 11px;
+    color: var(--text);
+    margin: 8px 0 15px;
+}
+
+.add-cart-button {
+    width: 100%;
+    padding: 13px;
+    background: var(--pink);
+    border: none;
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.add-cart-button:hover {
+    background: var(--brown);
+    color: white;
+}
+
+
+/* EMPTY STATE */
+
+.shop-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 75px 20px;
+    background: white;
+}
+
+.shop-empty span {
+    color: var(--gold);
+    font-size: 45px;
+}
+
+.shop-empty h3 {
+    font-family: var(--heading-font);
+    font-size: 28px;
+    margin: 15px 0;
+    font-weight: 500;
+}
+
+.shop-empty p {
+    font-size: 12px;
+    color: var(--text);
+}
+
+
+/* BRAND MESSAGE */
+
+.shop-brand-message {
+    padding: 85px 20px;
+    text-align: center;
+    background: var(--pink);
+}
+
+.shop-brand-message > span {
+    color: var(--gold);
+    font-size: 35px;
+}
+
+.shop-brand-message h2 {
+    font-family: var(--heading-font);
+    font-size: 38px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.shop-brand-message p {
+    color: var(--text);
+    font-size: 13px;
+}
+
+
+/* RESPONSIVENESS */
+
+@media(max-width: 1000px) {
+
+    .product-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media(max-width: 750px) {
+
+    .shop-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .shop-controls {
+        width: 100%;
+    }
+
+    .shop-controls input,
+    .shop-controls select {
+        flex: 1;
+        min-width: 0;
+        width: 50%;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .product-image {
+        height: 230px;
+    }
+
+}
+
+@media(max-width: 480px) {
+
+    .shop-hero {
+        min-height: 310px;
+        padding: 50px 7%;
+    }
+
+    .shop-hero h1 {
+        font-size: 40px;
+    }
+
+    .shop-hero-decoration {
+        position: absolute;
+        right: -30px;
+        bottom: 0;
+        font-size: 140px;
+    }
+
+    .shop-categories {
+        gap: 9px;
+        padding: 25px 12px;
+    }
+
+    .category-pill {
+        padding: 9px 13px;
+        font-size: 10px;
+    }
+
+    .shop-heading h2 {
+        font-size: 32px;
+    }
+
+    .shop-controls {
+        flex-direction: column;
+    }
+
+    .shop-controls input,
+    .shop-controls select {
+        width: 100%;
+    }
+
+    .product-grid {
+        gap: 12px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .product-details {
+        padding: 12px;
+    }
+
+    .product-details h3 {
+        font-size: 16px;
+    }
+
+    .product-description {
+        font-size: 10px;
+    }
+
+    .add-cart-button {
+        font-size: 9px;
+        padding: 11px 5px;
+    }
+
+    .shop-brand-message h2 {
+        font-size: 29px;
+    }
+
+}
+/* WISHLIST HEART ON PRODUCT CARDS */
+
+.product-card .wishlist-button {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 5;
+    box-shadow: 0 3px 12px rgba(73, 53, 46, 0.12);
+}
+

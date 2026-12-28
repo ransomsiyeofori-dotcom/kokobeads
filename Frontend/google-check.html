@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>KOKOBEADS Google Check</title>
+</head>
+<body>
+<h2>KOKOBEADS Google Check</h2>
+<p id="result">Loading Google...</p>
+
+<script src="https://accounts.google.com/gsi/client"
+onload="document.getElementById('result').textContent='Script downloaded. Checking initialization...';"
+onerror="document.getElementById('result').textContent='Google script failed.';">
+</script>
+
+<script>
+setTimeout(() => {
+    document.getElementById("result").textContent =
+        "Google API available: " +
+        Boolean(window.google && window.google.accounts && window.google.accounts.id);
+}, 2000);
+</script>
+</body>
+</html>

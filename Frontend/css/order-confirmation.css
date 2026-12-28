@@ -1,0 +1,317 @@
+.confirmation-page {
+    min-height: 100vh;
+    background: var(--cream);
+}
+
+.confirmation-account-link {
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.confirmation-main {
+    width: min(760px, 92%);
+    margin: 75px auto;
+}
+
+.confirmation-card {
+    padding: 48px;
+    background: white;
+    border: 1px solid rgba(197, 164, 109, .25);
+    box-shadow: 0 15px 50px rgba(73, 53, 46, .05);
+    text-align: center;
+}
+
+.confirmation-icon {
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    margin: 0 auto 25px;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.confirmation-eyebrow {
+    color: var(--gold);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.confirmation-card h1 {
+    margin: 18px 0;
+    color: var(--brown);
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.confirmation-card h1 span {
+    color: #a87969;
+}
+
+.confirmation-intro {
+    max-width: 480px;
+    margin: 0 auto 28px;
+    color: var(--light-brown);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.confirmation-message {
+    padding: 14px;
+    margin-bottom: 20px;
+    background: #fbf7f1;
+    color: var(--light-brown);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.confirmation-message.error {
+    background: #fff0ef;
+    color: #a43d37;
+}
+
+.order-details {
+    text-align: left;
+}
+
+.order-reference {
+    padding: 20px;
+    background: #fbf7f1;
+    text-align: center;
+}
+
+.order-reference span,
+.order-status-grid span {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--light-brown);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.order-reference strong {
+    color: var(--brown);
+    font-family: var(--heading-font);
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.order-status-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #eee5df;
+}
+
+.order-status-grid strong {
+    color: var(--brown);
+    font-size: 12px;
+    text-transform: capitalize;
+}
+
+.confirmation-items-heading h2,
+.confirmation-delivery-address h2 {
+    margin: 25px 0 17px;
+    color: var(--brown);
+    font-family: var(--heading-font);
+    font-size: 21px;
+    font-weight: 500;
+}
+
+.confirmation-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee5df;
+}
+
+.confirmation-item {
+    display: grid;
+    grid-template-columns: 58px 1fr auto;
+    align-items: center;
+    gap: 13px;
+}
+
+.confirmation-item img {
+    width: 58px;
+    height: 65px;
+    object-fit: cover;
+    background: #fbf7f1;
+}
+
+.confirmation-item h3 {
+    margin: 0 0 5px;
+    color: var(--brown);
+    font-family: var(--heading-font);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.confirmation-item p {
+    margin: 3px 0;
+    color: var(--light-brown);
+    font-size: 10px;
+}
+
+.confirmation-item > strong {
+    color: var(--brown);
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.confirmation-total-line,
+.confirmation-grand-total {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 17px;
+    color: var(--light-brown);
+    font-size: 12px;
+}
+
+.confirmation-total-line strong {
+    color: var(--brown);
+}
+
+.confirmation-grand-total {
+    margin-top: 18px;
+    padding: 20px 0;
+    border-top: 1px solid #eee5df;
+    color: var(--brown);
+    font-weight: 700;
+}
+
+.confirmation-grand-total strong {
+    font-family: var(--heading-font);
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.confirmation-delivery-address {
+    padding: 5px 0 20px;
+}
+
+.confirmation-delivery-address h2 {
+    font-size: 19px;
+}
+
+.confirmation-delivery-address p {
+    color: var(--light-brown);
+    font-size: 12px;
+    line-height: 1.9;
+    white-space: pre-line;
+}
+
+.confirmation-payment-note {
+    padding: 16px;
+    background: #fbf7f1;
+    color: var(--light-brown);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.confirmation-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    margin-top: 30px;
+}
+
+.confirmation-primary-button,
+.confirmation-secondary-button {
+    min-height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.confirmation-primary-button {
+    background: var(--brown);
+    color: white;
+}
+
+.confirmation-secondary-button {
+    border: 1px solid #e8ded8;
+    color: var(--brown);
+}
+
+@media (max-width: 550px) {
+    .confirmation-main {
+        margin: 40px auto;
+    }
+
+    .confirmation-card {
+        padding: 30px 20px;
+    }
+
+    .order-status-grid {
+        gap: 8px;
+    }
+}
+
+/* =========================================
+   KOKOBEADS ORDER CONFIRMATION FOOTER
+========================================= */
+
+.checkout-footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 35px 20px;
+    margin-top: 60px;
+    background: var(--brown, #49352e);
+    border-top: 1px solid rgba(197, 164, 109, 0.35);
+    text-align: center;
+}
+
+.checkout-footer a {
+    color: var(--pink, #eac6ce);
+    font-family: var(--heading-font, "Playfair Display", serif);
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-decoration: none;
+}
+
+.checkout-footer span {
+    color: #e0d4ce;
+    font-family: var(--body-font, "DM Sans", sans-serif);
+    font-size: 9px;
+    letter-spacing: 2px;
+    line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+    .checkout-footer {
+        padding: 30px 15px;
+        margin-top: 40px;
+    }
+
+    .checkout-footer a {
+        font-size: 21px;
+    }
+
+    .checkout-footer span {
+        font-size: 8px;
+        letter-spacing: 1.5px;
+    }
+}
+

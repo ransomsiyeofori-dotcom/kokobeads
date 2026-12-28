@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Review your selected KOKOBEADS jewellery and proceed to checkout.">
+
+    <title>Shopping Bag | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/cart.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>HANDCRAFTED WITH LOVE · MADE TO MAKE YOU SHINE</p>
+    </div>
+
+
+    <!-- HEADER -->
+    <!-- HEADER -->
+    <!-- Header -->
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+                <a href="about.html">Our Story</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link active">
+                    BAG <span id="cartCount">0</span>
+                </a>
+                <a href="login.html" class="account-link">ACCOUNT</a>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- CART HERO -->
+    <section class="cart-hero">
+
+        <div class="cart-hero-content">
+
+            <span class="section-eyebrow">YOUR KOKOBEADS SELECTION</span>
+
+            <h1>Your Shopping Bag</h1>
+
+            <p>
+                Beautiful pieces, thoughtfully selected just for you.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- BREADCRUMB -->
+    <div class="cart-breadcrumb">
+
+        <a href="index.html">Home</a>
+
+        <span>/</span>
+
+        <span>Shopping Bag</span>
+
+    </div>
+
+
+    <!-- SHOPPING CART -->
+    <main class="cart-main">
+
+        <div class="cart-layout">
+
+
+            <!-- CART ITEMS -->
+            <section class="cart-items-section">
+
+                <div class="cart-section-heading">
+
+                    <div>
+                        <span class="section-eyebrow">YOUR SELECTION</span>
+
+                        <h2>Shopping Bag</h2>
+                    </div>
+
+                    <span id="cartItemCount">0 ITEMS</span>
+
+                </div>
+
+
+                <!-- CART ITEMS WILL APPEAR HERE -->
+                <div id="cartItems" class="cart-items">
+
+                    <div class="cart-loading">
+                        Loading your shopping bag...
+                    </div>
+
+                </div>
+
+
+                <!-- CONTINUE SHOPPING -->
+                <a href="shop.html" class="continue-shopping">
+
+                    <span>←</span>
+
+                    CONTINUE SHOPPING
+
+                </a>
+
+            </section>
+
+
+            <!-- ORDER SUMMARY -->
+            <aside class="cart-summary">
+
+                <div class="summary-heading">
+
+                    <span class="section-eyebrow">THE TOTAL</span>
+
+                    <h2>Order Summary</h2>
+
+                </div>
+
+
+                <div class="summary-line">
+
+                    <span>Subtotal</span>
+
+                    <strong id="cartSubtotal">₦0.00</strong>
+
+                </div>
+
+
+                <div class="summary-line">
+
+                    <span>Delivery</span>
+
+                    <strong id="deliveryFee">Calculated at checkout</strong>
+
+                </div>
+
+
+                <div class="summary-divider"></div>
+
+
+                <div class="summary-total">
+
+                    <span>Estimated Total</span>
+
+                    <strong id="cartTotal">₦0.00</strong>
+
+                </div>
+
+
+                <p class="delivery-note">
+                    Delivery charges will be confirmed based on your delivery location.
+                </p>
+
+
+                <button
+                    type="button"
+                    id="checkoutButton"
+                    class="checkout-button"
+                    disabled>
+
+                    PROCEED TO CHECKOUT
+
+                    <span>→</span>
+
+                </button>
+
+
+                <div class="secure-checkout">
+
+                    <span>✦</span>
+
+                    Payment instructions will be confirmed after delivery charges are calculated.
+
+                </div>
+
+
+                <div class="summary-benefits">
+
+                    <div>
+                        <span>✧</span>
+                        Thoughtfully handcrafted
+                    </div>
+
+                    <div>
+                        <span>✧</span>
+                        Made with love
+                    </div>
+
+                    <div>
+                        <span>✧</span>
+                        Beautifully packaged
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+
+    <!-- BRAND MESSAGE -->
+    <section class="cart-brand-message">
+
+        <span class="section-eyebrow">A LITTLE SOMETHING SPECIAL</span>
+
+        <h2>
+            Every bead tells
+            <span>a story.</span>
+        </h2>
+
+        <p>
+            Thank you for choosing KOKOBEADS.
+            We can't wait for you to experience the beauty of our creations.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+        <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    KOKOBEADS
+                    <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+                </a>
+
+                <p>
+                    Celebrating African-inspired beauty through
+                    beautiful bead accessories.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>SHOP</h3>
+
+                <a href="shop.html">All Collections</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>INFORMATION</h3>
+
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="account.html">My Account</a>
+                <a href="cart.html">Shopping Bag</a>
+                <a href="admin/login.html" class="admin-access-link">Administrator Access</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>Have questions? We'd love to hear from you.</p>
+
+                <a href="contact.html">Contact Kokobeads →</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> KOKOBEADS.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <p>BEAUTIFULLY BEADED. UNIQUELY YOU.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+    <script src="js/cart.js"></script>
+
+    <script src="js/floating-nav.js"></script>
+
+</body>
+
+</html>

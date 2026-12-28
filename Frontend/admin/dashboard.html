@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Admin Dashboard | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin/dashboard.css">
+    <link rel="stylesheet" href="../css/admin/products.css">
+</head>
+
+<body class="admin-body">
+
+    <div class="admin-layout">
+
+        <aside class="admin-sidebar" id="adminSidebar">
+
+            <a href="../index.html" class="admin-brand">
+                KOKOBEADS
+                <span>ADMINISTRATION</span>
+            </a>
+
+            <div class="sidebar-label">WORKSPACE</div>
+
+            <nav class="admin-navigation">
+
+                <button class="admin-nav-link active" data-section="overview">
+                    <span>▦</span>
+                    Overview
+                </button>
+
+                <button class="admin-nav-link" data-section="products">
+                    <span>◇</span>
+                    Products
+                </button>
+
+                <button class="admin-nav-link" data-section="orders">
+                    <span>▤</span>
+                    Orders
+                </button>
+
+                <a href="../shop.html" class="admin-nav-link">
+                    <span>↗</span>
+                    View Store
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <div class="admin-profile">
+                    <div class="admin-avatar">A</div>
+
+                    <div>
+                        <strong id="adminName">Administrator</strong>
+                        <span>Store Administrator</span>
+                    </div>
+                </div>
+
+                <button class="logout-button" id="logoutButton">
+                    <span>↪</span>
+                    Sign Out
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <main class="admin-main">
+
+            <header class="admin-topbar">
+
+                <button class="sidebar-toggle" id="sidebarToggle"
+                    aria-label="Toggle sidebar">
+                    ☰
+                </button>
+
+                <div>
+                    <span class="topbar-label">KOKOBEADS MANAGEMENT</span>
+                    <h1 id="pageHeading">Overview</h1>
+                </div>
+
+                <a href="../index.html" class="store-link">
+                    Visit Store ↗
+                </a>
+
+            </header>
+
+
+            <div class="admin-content">
+
+                <!-- OVERVIEW -->
+
+                <section class="admin-section active" id="overviewSection">
+
+                    <div class="welcome-panel">
+                        <div>
+                            <span>ADMINISTRATOR WORKSPACE</span>
+                            <h2>Welcome back, <span id="welcomeName">Administrator</span>.</h2>
+                            <p>Manage your jewellery store, products and customer orders.</p>
+                        </div>
+
+                        <div class="welcome-decoration">K</div>
+                    </div>
+
+
+                    <div class="section-heading">
+                        <div>
+                            <span>STORE SUMMARY</span>
+                            <h2>Overview</h2>
+                        </div>
+                    </div>
+
+
+                    <div class="stats-grid">
+
+                        <article class="stat-card">
+                            <div class="stat-icon">◇</div>
+                            <span>Total Products</span>
+                            <strong id="totalProducts">—</strong>
+                            <small>Products in your catalogue</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon">▤</div>
+                            <span>Total Orders</span>
+                            <strong id="totalOrders">—</strong>
+                            <small>Customer orders</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon">◈</div>
+                            <span>Pending Orders</span>
+                            <strong id="pendingOrders">—</strong>
+                            <small>Orders awaiting attention</small>
+                        </article>
+
+                        <article class="stat-card">
+                            <div class="stat-icon">₦</div>
+                            <span>Store Revenue</span>
+                            <strong id="storeRevenue">—</strong>
+                            <small>Recorded order revenue</small>
+                        </article>
+
+                    </div>
+
+
+                    <div class="dashboard-panel">
+                        <div class="panel-heading">
+                            <div>
+                                <span>QUICK ACCESS</span>
+                                <h3>Store Management</h3>
+                            </div>
+                        </div>
+
+                        <div class="quick-actions">
+
+                            <button data-section="products">
+                                <span>◇</span>
+                                <strong>Manage Products</strong>
+                                <small>Add, edit and update products</small>
+                            </button>
+
+                            <button data-section="orders">
+                                <span>▤</span>
+                                <strong>Manage Orders</strong>
+                                <small>Review customer purchases</small>
+                            </button>
+
+                        </div>
+                    </div>
+
+                </section>
+
+
+                <!-- PRODUCTS -->
+
+                <section class="admin-section" id="productsSection">
+
+                    <div class="section-heading">
+                        <div>
+                            <span>PRODUCT CATALOGUE</span>
+                            <h2>Products</h2>
+                            <p>Manage your jewellery collection and inventory.</p>
+                        </div>
+
+                        <button class="primary-button" id="addProductButton">
+                            + Add New Product
+                        </button>
+                    </div>
+
+                    <div class="dashboard-panel">
+
+                        <div class="table-toolbar">
+                            <div>
+                                <h3>All Products</h3>
+                                <p id="productCount">Loading products...</p>
+                            </div>
+
+                            <input
+                                type="search"
+                                id="productSearch"
+                                placeholder="Search products..."
+                                aria-label="Search products"
+                            >
+                        </div>
+
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>Product</th>
+                                        <th>Category</th>
+                                        <th>Price</th>
+                                        <th>Stock</th>
+                                        <th>Status</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="productsTableBody">
+                                    <tr>
+                                        <td colspan="6" class="empty-state">
+                                            Loading products...
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+        <!-- PRODUCT MANAGEMENT MODAL -->
+        <div class="product-modal" id="productModal" aria-hidden="true">
+            <div class="product-modal-overlay" id="productModalOverlay"></div>
+
+            <div class="product-modal-content" role="dialog"
+                 aria-modal="true" aria-labelledby="productModalTitle">
+
+                <div class="product-modal-header">
+                    <div>
+                        <span>PRODUCT MANAGEMENT</span>
+                        <h2 id="productModalTitle">Add New Product</h2>
+                        <p>Create and manage your jewellery collection.</p>
+                    </div>
+                    <button type="button" id="closeProductModal"
+                            class="modal-close" aria-label="Close">&times;</button>
+                </div>
+
+                <form id="productForm" enctype="multipart/form-data">
+
+                    <div class="product-form-grid">
+                        <div class="form-field full-width">
+                            <label for="productName">Product Name *</label>
+                            <input type="text" id="productName" name="name"
+                                   maxlength="150" required>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="productDescription">Description *</label>
+                            <textarea id="productDescription" name="description"
+                                      rows="5" maxlength="5000" required></textarea>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="productCategory">Category *</label>
+                            <select id="productCategory" name="category" required>
+                                <option value="">Select category</option>
+                                <option value="bracelets">Bracelets</option>
+                                <option value="necklaces">Necklaces</option>
+                                <option value="anklets">Anklets</option>
+                                <option value="waist-beads">Waist Beads</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="productPrice">Price (₦) *</label>
+                            <input type="number" id="productPrice" name="price"
+                                   min="0" step="0.01" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="productStock">Available Stock *</label>
+                            <input type="number" id="productStock" name="stock"
+                                   min="0" step="1" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="productColors">Available Colours</label>
+                            <input type="text" id="productColors" name="colors"
+                                   placeholder="Gold, White, Pink">
+                            <small>Separate colours with commas.</small>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="productSizes">Available Sizes</label>
+                            <input type="text" id="productSizes" name="sizes"
+                                   placeholder="Small, Medium, Large">
+                            <small>Separate sizes with commas.</small>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label for="productImages">Product Images</label>
+                            <input type="file" id="productImages" name="images"
+                                   accept="image/jpeg,image/png,image/webp"
+                                   multiple>
+                            <small>Select up to 5 JPG, PNG or WebP images.
+                                Maximum 5 MB per image. You can add images
+                                in multiple selections. Published products
+                                require 5 images.</small>
+                            <div id="productImageCount" class="product-image-count">
+                                0 of 5 images selected
+                            </div>
+                            <div id="productImagePreview" class="product-image-preview"></div>
+                        </div>
+
+                        <div class="form-field full-width">
+                            <label class="publish-toggle">
+                                <input type="checkbox" id="productIsActive"
+                                       name="isActive">
+                                <span>Publish product immediately</span>
+                            </label>
+                            <small>Unpublished products remain visible only in your admin dashboard.</small>
+                        </div>
+                    </div>
+
+                    <div id="productFormMessage" class="product-form-message"
+                         role="status" aria-live="polite"></div>
+
+                    <div class="product-form-actions">
+                        <button type="button" id="cancelProductForm"
+                                class="secondary-button">Cancel</button>
+                        <button type="submit" id="saveProductButton"
+                                class="primary-button">Save Product</button>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+
+                <!-- ORDERS -->
+
+                <section class="admin-section" id="ordersSection">
+
+                    <div class="section-heading">
+                        <div>
+                            <span>CUSTOMER MANAGEMENT</span>
+                            <h2>Orders</h2>
+                            <p>Review and manage customer purchases.</p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-panel">
+
+                        <div class="panel-heading">
+                            <div>
+                                <h3>Customer Orders</h3>
+                                <p>Order management will appear here.</p>
+                            </div>
+                        </div>
+
+                        <div class="empty-state large-empty-state">
+                            <span>▤</span>
+                            <h3>Order management</h3>
+                            <p>Orders will appear here once the order management API is connected.</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <script src="../js/admin/dashboard.js"></script>
+    <script src="../js/admin/products.js"></script>
+
+</body>
+</html>

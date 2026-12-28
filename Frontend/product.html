@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover beautiful African-inspired handmade bead accessories at Kokobeads.">
+
+    <title>Product Details | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/product.css">
+
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+
+    <div class="announcement-bar">
+        BEAUTY IN EVERY BEAD — CELEBRATE YOUR STYLE WITH KOKOBEADS
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation"
+                aria-expanded="false">
+
+                ☰
+
+            </button>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="index.html">Home</a>
+
+                <a href="shop.html" class="active">Shop</a>
+
+                <a href="shop.html?category=bracelets">Bracelets</a>
+
+                <a href="shop.html?category=necklaces">Necklaces</a>
+
+                <a href="shop.html?category=anklets">Anklets</a>
+
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+
+                <a href="about.html">Our Story</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    BAG <span id="cartCount">0</span>
+                </a>
+
+                <a href="login.html" class="account-link">
+                    ACCOUNT
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- BREADCRUMB -->
+
+        <div class="product-breadcrumb">
+
+            <a href="index.html">HOME</a>
+
+            <span>/</span>
+
+            <a href="shop.html">SHOP</a>
+
+            <span>/</span>
+
+            <span>PRODUCT DETAILS</span>
+
+        </div>
+
+
+        <!-- PRODUCT DETAILS -->
+
+        <section class="product-detail-section">
+
+
+            <!-- LOADING -->
+
+            <div id="productLoading" class="product-loading">
+
+                <div class="product-spinner"></div>
+
+                <p>Loading beautiful details...</p>
+
+            </div>
+
+
+            <!-- ERROR MESSAGE -->
+
+            <div id="productError" class="product-error" hidden>
+
+                <span>✦</span>
+
+                <h2>Product Unavailable</h2>
+
+                <p>
+                    We couldn't find this product. It may have been
+                    removed or is currently unavailable.
+                </p>
+
+                <a href="shop.html" class="primary-button">
+                    RETURN TO SHOP
+                </a>
+
+            </div>
+
+
+            <!-- PRODUCT CONTENT -->
+
+            <div
+                id="productContent"
+                class="product-detail-grid"
+                hidden>
+
+
+                <!-- PRODUCT IMAGES -->
+
+                <div class="product-gallery">
+
+                    <div class="main-product-image">
+
+                        <img
+                            id="mainProductImage"
+                            src=""
+                            alt="Product image">
+
+                    </div>
+
+
+                    <!-- IMAGE THUMBNAILS -->
+
+                    <div
+                        class="product-thumbnails"
+                        id="productThumbnails">
+
+                    </div>
+
+                </div>
+
+
+                <!-- PRODUCT INFORMATION -->
+
+                <div class="product-information">
+
+                    <span
+                        class="eyebrow"
+                        id="productCategory">
+
+                    </span>
+
+
+                    <h1 id="productName"></h1>
+
+
+                    <div
+                        class="detail-price"
+                        id="productPrice">
+
+                    </div>
+
+                    <div
+                        class="product-stock-status"
+                        id="productStockStatus"
+                        aria-live="polite"
+                        hidden>
+                    </div>
+
+
+                    <div class="product-divider"></div>
+
+
+                    <p
+                        class="detail-description"
+                        id="productDescription">
+
+                    </p>
+
+
+                    <!-- COLOUR SELECTION -->
+
+                    <div
+                        class="product-option"
+                        id="colorOption"
+                        hidden>
+
+                        <label for="productColor">
+                            SELECT COLOUR
+                        </label>
+
+                        <select id="productColor">
+
+                            <option value="">
+                                Choose a colour
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- SIZE SELECTION -->
+
+                    <div
+                        class="product-option"
+                        id="sizeOption"
+                        hidden>
+
+                        <label for="productSize">
+                            SELECT SIZE
+                        </label>
+
+                        <select id="productSize">
+
+                            <option value="">
+                                Choose a size
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- QUANTITY -->
+
+                    <div class="quantity-section">
+
+                        <label>QUANTITY</label>
+
+                        <div class="quantity-control">
+
+                            <button
+                                type="button"
+                                id="decreaseQuantity"
+                                aria-label="Decrease quantity">
+
+                                −
+
+                            </button>
+
+                            <input
+                                type="number"
+                                id="productQuantity"
+                                value="1"
+                                min="1"
+                                max="99">
+
+                            <button
+                                type="button"
+                                id="increaseQuantity"
+                                aria-label="Increase quantity">
+
+                                +
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ADD TO CART -->
+
+                    <button
+                        id="addToCartButton"
+                        class="detail-add-button">
+
+                        ADD TO SHOPPING BAG
+
+                    </button>
+
+                    <button
+                        type="button"
+                        id="addToWishlistButton"
+                        class="product-wishlist-button">
+                        ♡ SAVE TO WISHLIST
+                    </button>
+
+
+                    <p
+                        id="productMessage"
+                        class="product-message"
+                        aria-live="polite">
+
+                    </p>
+
+
+                    <!-- EXTRA INFORMATION -->
+
+                    <div class="product-extra-info">
+
+                        <div>
+                            <span>✦</span>
+                            Beautifully Beaded
+                        </div>
+
+                        <div>
+                            <span>♡</span>
+                            African-Inspired Designs
+                        </div>
+
+                        <div>
+                            <span>✧</span>
+                            Made for Your Individual Style
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRAND MESSAGE -->
+
+        <section class="product-story">
+
+            <span class="eyebrow">
+                THE KOKOBEADS EXPERIENCE
+            </span>
+
+            <h2>Beauty in Every Detail.</h2>
+
+            <p>
+                Discover accessories that celebrate creativity,
+                individuality and the timeless beauty of
+                African-inspired bead artistry.
+            </p>
+
+        </section>
+
+        <!-- RELATED PRODUCTS -->
+
+        <section class="related-products-section" id="relatedProductsSection" hidden>
+
+            <div class="section-heading">
+                <span class="eyebrow">DISCOVER MORE</span>
+                <h2>You May Also Love</h2>
+                <p>Explore more beautiful pieces from the Kokobeads collection.</p>
+            </div>
+
+            <div class="homepage-products related-products-grid" id="relatedProducts"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+
+            <!-- BRAND -->
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+
+                    KOKOBEADS
+
+                    <span>
+                        AFRICAN BEAUTY. TIMELESS ELEGANCE.
+                    </span>
+
+                </a>
+
+                <p>
+                    Celebrating African-inspired beauty through
+                    beautiful bead accessories.
+                </p>
+
+            </div>
+
+
+            <!-- SHOP LINKS -->
+
+            <div class="footer-column">
+
+                <h3>SHOP</h3>
+
+                <a href="shop.html">All Collections</a>
+
+                <a href="shop.html?category=bracelets">
+                    Bracelets
+                </a>
+
+                <a href="shop.html?category=necklaces">
+                    Necklaces
+                </a>
+
+                <a href="shop.html?category=anklets">
+                    Anklets
+                </a>
+
+                <a href="shop.html?category=waist-beads">
+                    Waist Beads
+                </a>
+
+            </div>
+
+
+            <!-- INFORMATION -->
+
+            <div class="footer-column">
+
+                <h3>INFORMATION</h3>
+
+                <a href="about.html">Our Story</a>
+
+                <a href="contact.html">Contact Us</a>
+
+                <a href="account.html">My Account</a>
+
+            </div>
+
+
+            <!-- CONTACT -->
+
+            <div class="footer-column">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>
+                    Have questions? We'd love to hear from you.
+                </p>
+
+                <a href="contact.html">
+                    Contact Kokobeads →
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span>
+                KOKOBEADS. ALL RIGHTS RESERVED.
+            </p>
+
+            <p>
+                BEAUTIFULLY BEADED. UNIQUELY YOU.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="js/main.js"></script>
+
+    <script src="js/wishlist.js"></script>
+    <script src="js/product.js"></script>
+
+    <script src="js/floating-nav.js"></script>
+
+</body>
+
+</html>

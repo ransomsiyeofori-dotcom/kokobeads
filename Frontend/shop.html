@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the beautiful Kokobeads collection of African-inspired bracelets, necklaces, anklets and waist beads.">
+
+    <title>Shop | KOKOBEADS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/floating-nav.css">
+    <link rel="stylesheet" href="css/preloader.css">
+    <script src="js/preloader.js"></script>
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+
+<body>
+
+    <div class="announcement-bar">
+        BEAUTY IN EVERY BEAD — CELEBRATE YOUR STYLE WITH KOKOBEADS
+    </div>
+
+    <header class="header">
+
+        <div class="header-container">
+
+            <a href="index.html" class="logo">
+                KOKOBEADS
+                <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation" id="navigation">
+
+                <a href="index.html">Home</a>
+                <a href="shop.html" class="active">Shop</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+                <a href="about.html">Our Story</a>
+
+            </nav>
+
+            <div class="header-actions">
+
+                <a href="cart.html" class="cart-link">
+                    BAG <span id="cartCount">0</span>
+                </a>
+
+                <a href="login.html" class="account-link">ACCOUNT</a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- Shop Hero -->
+
+        <section class="shop-hero">
+
+            <div class="shop-hero-content">
+
+                <span class="eyebrow">THE KOKOBEADS COLLECTION</span>
+
+                <h1>
+                    Discover Your
+                    <span>Beautiful Side.</span>
+                </h1>
+
+                <p>
+                    Explore unique bead accessories inspired by
+                    African creativity, culture and timeless beauty.
+                </p>
+
+                <div class="shop-breadcrumb">
+                    HOME <span>/</span> SHOP
+                </div>
+
+            </div>
+
+            <div class="shop-hero-decoration">
+                ✦
+            </div>
+
+        </section>
+
+
+        <!-- Categories -->
+
+        <section class="shop-categories">
+
+            <a href="#products" data-category="all" class="category-pill active">
+                All Collections
+            </a>
+
+            <a href="#products" data-category="bracelets" class="category-pill">
+                Bracelets
+            </a>
+
+            <a href="#products" data-category="necklaces" class="category-pill">
+                Necklaces
+            </a>
+
+            <a href="#products" data-category="anklets" class="category-pill">
+                Anklets
+            </a>
+
+            <a href="#products" data-category="waist-beads" class="category-pill">
+                Waist Beads
+            </a>
+
+        </section>
+
+
+        <!-- Products -->
+
+        <section class="shop-products section-padding" id="products">
+
+            <div class="shop-heading">
+
+                <div>
+                    <span class="eyebrow">FIND YOUR FAVOURITE</span>
+                    <h2>Our Collection</h2>
+                    <p id="productCount">Discover the Kokobeads collection.</p>
+                </div>
+
+                <div class="shop-controls">
+
+                    <input
+                        type="search"
+                        id="productSearch"
+                        placeholder="Search accessories..."
+                        aria-label="Search products">
+
+                    <select id="sortProducts" aria-label="Sort products">
+
+                        <option value="newest">Newest Arrivals</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="name">Name: A to Z</option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <div class="product-grid" id="productGrid">
+
+                <div class="shop-loading">
+                    <span class="loading-spinner"></span>
+                    <p>Discovering beautiful collections...</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Brand Message -->
+
+        <section class="shop-brand-message">
+
+            <span>✦</span>
+
+            <h2>Every Bead Tells a Story.</h2>
+
+            <p>
+                Celebrate your individuality with beautiful
+                African-inspired bead accessories.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    KOKOBEADS
+                    <span>AFRICAN BEAUTY. TIMELESS ELEGANCE.</span>
+                </a>
+
+                <p>
+                    Celebrating African-inspired beauty through
+                    beautiful bead accessories.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>SHOP</h3>
+
+                <a href="shop.html">All Collections</a>
+                <a href="shop.html?category=bracelets">Bracelets</a>
+                <a href="shop.html?category=necklaces">Necklaces</a>
+                <a href="shop.html?category=anklets">Anklets</a>
+                <a href="shop.html?category=waist-beads">Waist Beads</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>INFORMATION</h3>
+
+                <a href="about.html">Our Story</a>
+                <a href="contact.html">Contact Us</a>
+                <a href="account.html">My Account</a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>GET IN TOUCH</h3>
+
+                <p>Have questions? We'd love to hear from you.</p>
+
+                <a href="contact.html">Contact Kokobeads →</a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> KOKOBEADS.
+                ALL RIGHTS RESERVED.
+            </p>
+
+            <p>BEAUTIFULLY BEADED. UNIQUELY YOU.</p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/shop.js"></script>
+
+    <script src="js/floating-nav.js"></script>
+
+</body>
+</html>

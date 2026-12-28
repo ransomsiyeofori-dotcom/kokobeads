@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>KOKOBEADS Google Test</title>
+</head>
+<body>
+    <h2>Google Authentication Diagnostic</h2>
+    <p id="status">Loading Google script...</p>
+
+    <script
+        src="https://accounts.google.com/gsi/client"
+        onload="document.getElementById('status').textContent='Google script loaded successfully.'; checkGoogle();"
+        onerror="document.getElementById('status').textContent='Google script failed to load.'">
+    </script>
+
+    <script>
+        function checkGoogle() {
+            const status = document.getElementById("status");
+
+            if (window.google && window.google.accounts && window.google.accounts.id) {
+                status.textContent = "SUCCESS: Google Identity Services is available.";
+            } else {
+                status.textContent = "ERROR: Script loaded, but Google Identity Services is unavailable.";
+            }
+        }
+    </script>
+</body>
+</html>

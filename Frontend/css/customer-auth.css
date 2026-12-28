@@ -1,0 +1,308 @@
+/* =========================================
+   KOKOBEADS CUSTOMER AUTHENTICATION
+========================================= */
+
+.customer-auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background:
+        radial-gradient(ellipse at 10% 20%, rgba(234, 198, 206, .35), transparent 45%),
+        var(--cream);
+}
+
+/* HEADER */
+
+.customer-auth-page .header-container {
+    min-height: 78px;
+}
+
+.auth-back-link {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: color .3s;
+}
+
+.auth-back-link:hover {
+    color: white;
+}
+
+/* MAIN */
+
+.auth-main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 65px 20px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 490px;
+    padding: 48px 45px;
+    background: rgba(255, 255, 255, .92);
+    border: 1px solid rgba(197, 164, 109, .25);
+    box-shadow: 0 18px 65px rgba(73, 53, 46, .09);
+    text-align: center;
+}
+
+.register-card {
+    max-width: 530px;
+}
+
+.auth-brand-mark {
+    width: 48px;
+    height: 48px;
+    margin: 0 auto 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    color: var(--gold);
+    font-size: 23px;
+}
+
+.auth-card h1 {
+    margin: 12px 0 13px;
+    font-family: var(--heading-font);
+    font-size: clamp(30px, 5vw, 39px);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.auth-card h1 span {
+    color: #a87969;
+}
+
+.auth-intro {
+    max-width: 360px;
+    margin: 0 auto 30px;
+    color: var(--light-brown);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* FORM */
+
+.auth-card form {
+    text-align: left;
+}
+
+.auth-field {
+    margin-bottom: 20px;
+}
+
+.auth-field label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--brown);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.auth-field label span {
+    color: var(--light-brown);
+    font-weight: 400;
+}
+
+.auth-field input {
+    width: 100%;
+    min-height: 49px;
+    padding: 12px 15px;
+    border: 1px solid #e8ded8;
+    outline: none;
+    background: #fffdfb;
+    color: var(--brown);
+    font-size: 13px;
+    transition: border-color .3s, box-shadow .3s;
+}
+
+.auth-field input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(197, 164, 109, .12);
+}
+
+.auth-field input::placeholder {
+    color: #b5a69e;
+    font-size: 12px;
+}
+
+.field-hint {
+    display: block;
+    margin-top: 7px;
+    color: var(--light-brown);
+    font-size: 10px;
+}
+
+.auth-message {
+    display: none;
+    margin: 12px 0;
+    padding: 11px 13px;
+    text-align: left;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.auth-message.success {
+    display: block;
+    background: #edf7ed;
+    color: #326b39;
+}
+
+.auth-message.error {
+    display: block;
+    background: #fff0ef;
+    color: #a43d37;
+}
+
+.auth-submit-button {
+    width: 100%;
+    min-height: 52px;
+    margin-top: 8px;
+    border: 1px solid var(--brown);
+    background: var(--brown);
+    color: white;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background .3s, border-color .3s;
+}
+
+.auth-submit-button:hover {
+    background: #735448;
+    border-color: #735448;
+}
+
+.auth-submit-button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+/* DIVIDER AND LINKS */
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 28px 0 20px;
+}
+
+.auth-divider span {
+    flex: 1;
+    height: 1px;
+    background: #eee5df;
+}
+
+.auth-divider small {
+    color: var(--light-brown);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.auth-secondary-button {
+    min-height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--gold);
+    color: var(--brown);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    transition: background .3s, color .3s;
+}
+
+.auth-secondary-button:hover {
+    background: var(--pink);
+}
+
+.auth-footer {
+    margin-top: 25px;
+    color: var(--light-brown);
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.auth-page-footer {
+    padding: 22px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    background: var(--brown);
+    color: white;
+    text-align: center;
+}
+
+.auth-page-footer a {
+    font-family: var(--heading-font);
+    font-size: 18px;
+    letter-spacing: 3px;
+}
+
+.auth-page-footer span {
+    color: #eac6ce;
+    font-size: 8px;
+    letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .customer-auth-page .header-container {
+        min-height: 70px;
+        padding: 10px 5%;
+    }
+
+    .customer-auth-page .logo {
+        font-size: 21px;
+    }
+
+    .customer-auth-page .logo span {
+        font-size: 7px;
+    }
+
+    .auth-back-link {
+        font-size: 9px;
+    }
+
+    .auth-main {
+        padding: 35px 15px;
+    }
+
+    .auth-card {
+        padding: 35px 23px;
+    }
+
+    .auth-card h1 {
+        font-size: 31px;
+    }
+
+    .announcement-bar {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+}
+
+/* GOOGLE SOCIAL AUTHENTICATION */
+
+.google-signin-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: 25px 0 5px;
+}
+
+#googleSignInButton {
+    min-height: 42px;
+    display: flex;
+    justify-content: center;
+}
+
