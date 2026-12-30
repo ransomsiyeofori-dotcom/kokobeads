@@ -47,6 +47,12 @@ router.post("/link/google", loginLimiter, customerAuth, require("../Controllers/
 
 // CURRENT CUSTOMER
 router.get("/me", customerAuth, me);
+router.put("/profile", customerAuth, require("../Controllers/customerAuthController").updateProfile);
+router.get("/addresses", customerAuth, require("../Controllers/customerAuthController").getAddresses);
+router.post("/addresses", customerAuth, require("../Controllers/customerAuthController").addAddress);
+router.put("/addresses/:addressId", customerAuth, require("../Controllers/customerAuthController").updateAddress);
+router.delete("/addresses/:addressId", customerAuth, require("../Controllers/customerAuthController").deleteAddress);
+router.patch("/addresses/:addressId/default", customerAuth, require("../Controllers/customerAuthController").setDefaultAddress);
 
 // CUSTOMER LOGOUT
 router.post("/logout", customerAuth, logout);

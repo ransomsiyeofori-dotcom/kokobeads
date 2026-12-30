@@ -3,7 +3,13 @@ const Customer = require("../Models/Customer");
 
 module.exports = async function customerAuth(req, res, next) {
     try {
-        const token = req.cookies?.kokobeadsCustomerSession;
+        const authorization = req.headers.authorization || "";
+
+        const bearerToken = authorization.startsWith("Bearer ")
+            ? authorization.slice(7).trim()
+            : null;
+
+        const token = bearerToken || req.cookies?.kokobeadsCustomerSession;
 
         if (!token) {
             return res.status(401).json({

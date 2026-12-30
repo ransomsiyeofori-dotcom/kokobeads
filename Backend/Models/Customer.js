@@ -63,7 +63,50 @@ const customerSchema = new mongoose.Schema({
     lastLogin: {
         type: Date,
         default: null
-    }
+    },
+
+    addresses: [{
+        fullName: {
+            type: String,
+            required: true,
+            trim: true,
+            maxlength: 100
+        },
+        phone: {
+            type: String,
+            required: true,
+            trim: true,
+            maxlength: 25
+        },
+        address: {
+            type: String,
+            required: true,
+            trim: true,
+            maxlength: 300
+        },
+        city: {
+            type: String,
+            required: true,
+            trim: true,
+            maxlength: 100
+        },
+        state: {
+            type: String,
+            required: true,
+            trim: true,
+            maxlength: 100
+        },
+        additionalInformation: {
+            type: String,
+            trim: true,
+            maxlength: 500,
+            default: ""
+        },
+        isDefault: {
+            type: Boolean,
+            default: false
+        }
+    }]
 }, {
     timestamps: true
 });
