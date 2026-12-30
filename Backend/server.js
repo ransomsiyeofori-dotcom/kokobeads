@@ -31,6 +31,8 @@ app.use(cors({
         "http://127.0.0.1:8158",
         "http://localhost:8160",
         "http://127.0.0.1:8160",
+        "http://localhost:8161",
+        "http://127.0.0.1:8161",
         "https://localhost",
         "https://ransomsiyeofori-dotcom.github.io"
     ],
