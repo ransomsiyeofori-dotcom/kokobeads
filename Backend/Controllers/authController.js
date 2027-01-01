@@ -7,7 +7,7 @@ const COOKIE_NAME = "kokobeadsAdminSession";
 const cookieOptions = {
     httpOnly: true,
     secure: process.env.NODE_ENV === "production",
-    sameSite: "strict",
+    sameSite: "none",
     path: "/",
     maxAge: 8 * 60 * 60 * 1000
 };
@@ -109,7 +109,7 @@ exports.logout = (req, res) => {
     res.clearCookie(COOKIE_NAME, {
         httpOnly: true,
         secure: process.env.NODE_ENV === "production",
-        sameSite: "strict",
+        sameSite: "none",
         path: "/"
     });
 
