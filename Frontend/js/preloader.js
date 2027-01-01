@@ -1,51 +1,85 @@
-/* =====================================
-   KOKOBEADS PREMIUM PRELOADER
-===================================== */
+/* =========================================
+   KOKOBEADS — LUXURY ANIMATED INTRODUCTION
+   Total duration: 5 seconds
+========================================= */
 
 (() => {
+    if (document.querySelector(".koko-preloader")) return;
+
+    const startTime = performance.now();
+    const TOTAL_DURATION = 5000;
+    const FADE_DURATION = 500;
     const preloader = document.createElement("div");
 
     preloader.className = "koko-preloader";
     preloader.setAttribute("role", "status");
-    preloader.setAttribute("aria-label", "Loading Kokobeads");
+    preloader.setAttribute("aria-label", "Welcome to KOKOBEADS");
 
     preloader.innerHTML = `
         <div class="preloader-content">
-            <div class="preloader-brand">KOKOBEADS</div>
+
+            <div class="preloader-orbit" aria-hidden="true">
+
+                <div class="preloader-ring"></div>
+                <div class="preloader-ring-inner"></div>
+
+                <div class="preloader-center">
+                    <div class="preloader-brand">KOKOBEADS</div>
+                </div>
+
+                <span class="preloader-bead"></span>
+                <span class="preloader-bead"></span>
+                <span class="preloader-bead"></span>
+                <span class="preloader-bead"></span>
+                <span class="preloader-bead"></span>
+                <span class="preloader-bead"></span>
+
+                <span class="preloader-sparkle">✧</span>
+                <span class="preloader-sparkle">✦</span>
+                <span class="preloader-sparkle">✧</span>
+
+            </div>
+
             <div class="preloader-tagline">
                 AFRICAN BEAUTY. TIMELESS ELEGANCE.
             </div>
 
-            <div class="preloader-beads" aria-hidden="true">
-                <span></span>
-                <span></span>
-                <span></span>
-                <span></span>
+            <div class="preloader-caption">
+                Beaded with love
             </div>
 
-            <div class="preloader-caption">
-                Preparing something beautiful
-            </div>
         </div>
     `;
 
     document.documentElement.appendChild(preloader);
 
+    let pageLoaded = document.readyState === "complete";
+    let hidden = false;
+
     const hidePreloader = () => {
-        preloader.classList.add("is-hidden");
+        if (hidden || !pageLoaded) return;
+
+        const elapsed = performance.now() - startTime;
+        const remaining = Math.max(0, TOTAL_DURATION - FADE_DURATION - elapsed);
 
         window.setTimeout(() => {
-            preloader.remove();
-        }, 700);
+            if (hidden) return;
+
+            hidden = true;
+            preloader.classList.add("is-hidden");
+
+            window.setTimeout(() => {
+                preloader.remove();
+            }, FADE_DURATION);
+        }, remaining);
     };
 
-    if (document.readyState === "complete") {
-        window.setTimeout(hidePreloader, 350);
-    } else {
+    if (!pageLoaded) {
         window.addEventListener("load", () => {
-            window.setTimeout(hidePreloader, 350);
+            pageLoaded = true;
+            hidePreloader();
         }, { once: true });
     }
 
-    window.setTimeout(hidePreloader, 10000);
+    hidePreloader();
 })();

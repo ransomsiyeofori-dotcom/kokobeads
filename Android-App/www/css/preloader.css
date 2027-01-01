@@ -1,110 +1,369 @@
-/* KOKOBEADS LUXURY APP PRELOADER */
+/* =========================================
+   KOKOBEADS — LUXURY ANIMATED INTRODUCTION
+========================================= */
 
-.app-preloader {
+.koko-preloader {
+    --cream: #fbf7f1;
+    --pink: #eac6ce;
+    --pink-dark: #dcaeb9;
+    --gold: #c5a46d;
+    --brown: #49352e;
+
     position: fixed;
     inset: 0;
-    z-index: 99999;
+    z-index: 999999;
     display: flex;
     align-items: center;
     justify-content: center;
-    background: #fbf7f1;
-    transition: opacity .9s ease, visibility .9s ease;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at center, #fffdf9 0%, var(--cream) 70%);
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .5s ease, visibility .5s ease;
 }
 
-.app-preloader.hide {
+.koko-preloader.is-hidden {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
 }
 
 .preloader-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
-    animation: preloaderReveal 1.2s ease both;
+    padding: 30px 20px;
 }
 
-.preloader-emblem {
-    width: 92px;
-    height: 92px;
-    margin: 0 auto 25px;
-    border: 1px solid #c5a46d;
-    border-radius: 50%;
+.preloader-orbit {
+    position: relative;
+    width: 190px;
+    height: 190px;
     display: flex;
     align-items: center;
     justify-content: center;
-    position: relative;
-    color: #c5a46d;
-    font-family: 'Playfair Display', serif;
-    font-size: 54px;
+    margin-bottom: 27px;
 }
 
-.preloader-emblem::before,
-.preloader-emblem::after {
+.preloader-ring {
+    position: absolute;
+    inset: 7px;
+    border: 1px solid rgba(197, 164, 109, .65);
+    border-radius: 50%;
+    transform: scale(.45) rotate(-90deg);
+    opacity: 0;
+    animation: kokoRingReveal 1.3s ease-out .35s forwards;
+}
+
+.preloader-ring::before,
+.preloader-ring::after {
     content: "";
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(220, 174, 185, .65);
+}
+
+.preloader-ring::before {
+    inset: 8px;
+}
+
+.preloader-ring::after {
+    inset: 17px;
+    border-color: rgba(197, 164, 109, .25);
+}
+
+.preloader-ring-inner {
+    position: absolute;
+    inset: -5px;
+    border: 1px dashed rgba(197, 164, 109, .5);
+    border-radius: 50%;
+    opacity: 0;
+    animation: kokoOrbitReveal 1s ease-out .8s forwards,
+               kokoRotate 18s linear 1.8s infinite;
+}
+
+.preloader-center {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .4);
+    box-shadow: 0 0 35px rgba(197, 164, 109, .12);
+    animation: kokoCenterReveal 1.1s cubic-bezier(.2,.8,.2,1) .65s both;
+}
+
+.preloader-brand {
+    position: relative;
+    overflow: hidden;
+    color: var(--brown);
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(19px, 5.5vw, 27px);
+    font-weight: 600;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateY(15px);
+    animation: kokoBrandReveal 1s ease-out 1.35s forwards;
+}
+
+.preloader-brand::after {
+    content: "";
+    position: absolute;
+    top: -30%;
+    left: -70%;
+    width: 35%;
+    height: 160%;
+    transform: rotate(25deg);
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, .9),
+        transparent
+    );
+    animation: kokoShimmer 1.2s ease-in-out 2.5s forwards;
+}
+
+.preloader-tagline {
+    margin-top: 2px;
+    color: #9b8065;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    opacity: 0;
+    transform: translateY(10px);
+    animation: kokoTaglineReveal .8s ease-out 2.3s forwards;
+}
+
+.preloader-caption {
+    margin-top: 35px;
+    color: #a38d79;
+    font-family: "DM Sans", sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    opacity: 0;
+    animation: kokoCaptionReveal .8s ease-out 3s forwards;
+}
+
+.preloader-caption::before,
+.preloader-caption::after {
+    content: "✦";
+    display: inline-block;
+    margin: 0 10px;
+    color: var(--gold);
+    font-size: 9px;
+}
+
+.preloader-bead {
     position: absolute;
     width: 9px;
     height: 9px;
     border-radius: 50%;
-    background: #dcaeb9;
-    box-shadow: 0 0 12px rgba(197,164,109,.35);
+    background: radial-gradient(circle at 30% 25%, #fff, var(--pink) 45%, var(--pink-dark));
+    box-shadow: 0 2px 8px rgba(220, 174, 185, .35);
+    opacity: 0;
+    animation: kokoFloatingBead 3s ease-in-out infinite;
 }
 
-.preloader-emblem::before {
-    top: 5px;
-    left: 15px;
-    animation: beadOrbit 3s linear infinite;
+.preloader-bead:nth-child(1) {
+    top: 12%;
+    left: 15%;
+    animation-delay: .2s;
 }
 
-.preloader-emblem::after {
-    bottom: 5px;
-    right: 15px;
-    animation: beadOrbit 3s linear infinite reverse;
+.preloader-bead:nth-child(2) {
+    top: 25%;
+    right: 10%;
+    width: 12px;
+    height: 12px;
+    background: radial-gradient(circle at 30% 25%, #fff8e9, #d7b36f 55%, #b58d4e);
+    animation-delay: .8s;
 }
 
-.preloader-name {
-    color: #49352e;
-    font-family: 'Playfair Display', serif;
-    font-size: 27px;
-    letter-spacing: 7px;
-    margin-left: 7px;
-    font-weight: 500;
+.preloader-bead:nth-child(3) {
+    bottom: 18%;
+    left: 9%;
+    width: 7px;
+    height: 7px;
+    animation-delay: 1.1s;
 }
 
-.preloader-tagline {
-    color: #90766b;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 9px;
-    letter-spacing: 2.5px;
-    margin-top: 12px;
+.preloader-bead:nth-child(4) {
+    bottom: 12%;
+    right: 17%;
+    background: radial-gradient(circle at 30% 25%, #fff, #d7b36f 55%, #b58d4e);
+    animation-delay: .5s;
 }
 
-.preloader-progress {
-    width: 125px;
-    height: 2px;
-    margin: 38px auto 0;
-    background: #eadde0;
-    overflow: hidden;
+.preloader-bead:nth-child(5) {
+    top: 50%;
+    left: 2%;
+    width: 6px;
+    height: 6px;
+    animation-delay: 1.5s;
 }
 
-.preloader-progress span {
-    display: block;
-    width: 40%;
-    height: 100%;
-    background: #c5a46d;
-    animation: preloaderLoading 1.8s ease-in-out infinite;
+.preloader-bead:nth-child(6) {
+    top: 48%;
+    right: 2%;
+    width: 7px;
+    height: 7px;
+    animation-delay: 1s;
 }
 
-@keyframes preloaderReveal {
-    from { opacity: 0; transform: translateY(15px); }
-    to { opacity: 1; transform: translateY(0); }
+.preloader-sparkle {
+    position: absolute;
+    color: var(--gold);
+    font-size: 13px;
+    opacity: 0;
+    animation: kokoSparkle 2s ease-in-out infinite;
 }
 
-@keyframes beadOrbit {
-    0% { transform: scale(.8); opacity: .5; }
-    50% { transform: scale(1.25); opacity: 1; }
-    100% { transform: scale(.8); opacity: .5; }
+.preloader-sparkle:nth-of-type(7) {
+    top: 8%;
+    right: 25%;
+    animation-delay: .5s;
 }
 
-@keyframes preloaderLoading {
-    from { transform: translateX(-110%); }
-    to { transform: translateX(350%); }
+.preloader-sparkle:nth-of-type(8) {
+    bottom: 15%;
+    left: 27%;
+    animation-delay: 1.2s;
+}
+
+.preloader-sparkle:nth-of-type(9) {
+    bottom: 27%;
+    right: 13%;
+    animation-delay: .9s;
+}
+
+@keyframes kokoRingReveal {
+    to {
+        transform: scale(1) rotate(0);
+        opacity: 1;
+    }
+}
+
+@keyframes kokoOrbitReveal {
+    to {
+        opacity: .8;
+    }
+}
+
+@keyframes kokoRotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes kokoCenterReveal {
+    from {
+        transform: scale(.65);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes kokoBrandReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes kokoShimmer {
+    to {
+        left: 140%;
+    }
+}
+
+@keyframes kokoTaglineReveal {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes kokoCaptionReveal {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes kokoFloatingBead {
+    0%, 100% {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0) scale(.6);
+    }
+    25%, 75% {
+        opacity: .9;
+    }
+    50% {
+        opacity: 1;
+        transform: translate3d(0, -14px, 0) scale(1.15);
+    }
+}
+
+@keyframes kokoSparkle {
+    0%, 100% {
+        opacity: 0;
+        transform: scale(.5) rotate(0);
+    }
+    50% {
+        opacity: .9;
+        transform: scale(1.3) rotate(45deg);
+    }
+}
+
+@media (max-width: 380px) {
+    .preloader-brand {
+        font-size: 18px;
+        letter-spacing: .5px;
+    }
+
+    .preloader-orbit {
+        width: 165px;
+        height: 165px;
+    }
+
+    .preloader-center {
+        width: 112px;
+        height: 112px;
+    }
+
+    .preloader-tagline {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .koko-preloader *,
+    .koko-preloader *::before,
+    .koko-preloader *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .preloader-ring,
+    .preloader-ring-inner,
+    .preloader-center,
+    .preloader-brand,
+    .preloader-tagline,
+    .preloader-caption {
+        opacity: 1;
+        transform: none;
+    }
 }
