@@ -1,0 +1,110 @@
+/* KOKOBEADS LUXURY APP PRELOADER */
+
+.app-preloader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fbf7f1;
+    transition: opacity .9s ease, visibility .9s ease;
+}
+
+.app-preloader.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.preloader-content {
+    text-align: center;
+    animation: preloaderReveal 1.2s ease both;
+}
+
+.preloader-emblem {
+    width: 92px;
+    height: 92px;
+    margin: 0 auto 25px;
+    border: 1px solid #c5a46d;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #c5a46d;
+    font-family: 'Playfair Display', serif;
+    font-size: 54px;
+}
+
+.preloader-emblem::before,
+.preloader-emblem::after {
+    content: "";
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #dcaeb9;
+    box-shadow: 0 0 12px rgba(197,164,109,.35);
+}
+
+.preloader-emblem::before {
+    top: 5px;
+    left: 15px;
+    animation: beadOrbit 3s linear infinite;
+}
+
+.preloader-emblem::after {
+    bottom: 5px;
+    right: 15px;
+    animation: beadOrbit 3s linear infinite reverse;
+}
+
+.preloader-name {
+    color: #49352e;
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    letter-spacing: 7px;
+    margin-left: 7px;
+    font-weight: 500;
+}
+
+.preloader-tagline {
+    color: #90766b;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    margin-top: 12px;
+}
+
+.preloader-progress {
+    width: 125px;
+    height: 2px;
+    margin: 38px auto 0;
+    background: #eadde0;
+    overflow: hidden;
+}
+
+.preloader-progress span {
+    display: block;
+    width: 40%;
+    height: 100%;
+    background: #c5a46d;
+    animation: preloaderLoading 1.8s ease-in-out infinite;
+}
+
+@keyframes preloaderReveal {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes beadOrbit {
+    0% { transform: scale(.8); opacity: .5; }
+    50% { transform: scale(1.25); opacity: 1; }
+    100% { transform: scale(.8); opacity: .5; }
+}
+
+@keyframes preloaderLoading {
+    from { transform: translateX(-110%); }
+    to { transform: translateX(350%); }
+}

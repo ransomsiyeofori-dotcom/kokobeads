@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fbf7f1">
+    <title>My Wishlist | KOKOBEADS</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <a href="shop.html" class="icon-button">‹</a>
+        <a href="home.html" class="brand">
+            <span>KOKOBEADS</span>
+            <small>AFRICAN BEAUTY. TIMELESS ELEGANCE.</small>
+        </a>
+        <a href="cart.html" class="icon-button">♡</a>
+    </header>
+
+    <main class="wishlist-page">
+
+        <section class="wishlist-intro">
+            <span class="eyebrow">YOUR PERSONAL COLLECTION</span>
+            <h1>Things you<br><em>love.</em></h1>
+            <p>Keep your favourite pieces close. Your beautiful discoveries belong here.</p>
+        </section>
+
+        <section class="wishlist-content">
+
+            <div class="wishlist-heading">
+                <h2>My Wishlist</h2>
+                <span id="wishlistCount">0 items</span>
+            </div>
+
+            <div class="wishlist-empty" id="wishlistEmpty">
+                <span class="wishlist-heart">♡</span>
+                <h3>A little space for love.</h3>
+                <p>You haven't saved any pieces yet. Explore our collection and save the jewellery that catches your eye.</p>
+                <a href="shop.html" class="wishlist-shop-button">EXPLORE COLLECTION</a>
+            </div>
+
+            <div class="wishlist-grid" id="wishlistGrid"></div>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-navigation">
+        <a href="home.html" class="nav-item">
+            <span>⌂</span><small>Home</small>
+        </a>
+        <a href="shop.html" class="nav-item">
+            <span>⌕</span><small>Shop</small>
+        </a>
+        <a href="wishlist.html" class="nav-item active">
+            <span>♡</span><small>Wishlist</small>
+        </a>
+        <a href="cart.html" class="nav-item">
+            <span>▢</span><small>Bag</small>
+        </a>
+        <a href="account.html" class="nav-item">
+            <span>♙</span><small>Account</small>
+        </a>
+    </nav>
+
+    <script src="js/wishlist.js"></script>
+    <script src="js/wishlist-page.js"></script>
+</body>
+</html>

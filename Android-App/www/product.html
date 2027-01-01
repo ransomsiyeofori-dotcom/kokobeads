@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fbf7f1">
+    <title>Product Details | KOKOBEADS</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <a href="shop.html" class="icon-button">‹</a>
+        <a href="home.html" class="brand">
+            <span>KOKOBEADS</span>
+            <small>AFRICAN BEAUTY. TIMELESS ELEGANCE.</small>
+        </a>
+        <a href="cart.html" class="icon-button">♡</a>
+    </header>
+
+    <main class="product-page">
+
+        <div class="product-gallery">
+            <img id="productImage" src="assets/bracelets.jpg" alt="KOKOBEADS jewellery">
+            <span class="gallery-label">HANDCRAFTED WITH LOVE</span>
+        </div>
+
+        <div class="product-thumbnails" id="productThumbnails" aria-label="Product images"></div>
+
+        <section class="product-details">
+
+            <span class="eyebrow" id="productCategory">THE KOKOBEADS COLLECTION</span>
+
+            <h1 id="productName">Discover your perfect piece.</h1>
+
+            <p class="product-price" id="productPrice">Price available soon</p>
+
+            <div class="product-divider"></div>
+
+            <p class="product-description" id="productDescription">
+                Beautifully handcrafted bead jewellery inspired by African beauty and timeless elegance.
+                Every piece is thoughtfully created to celebrate your individuality.
+            </p>
+
+            <div class="product-option">
+                <label>CHOOSE YOUR COLOUR</label>
+                <div class="colour-options">
+                    <button class="colour-chip active" data-colour="Gold">Gold</button>
+                    <button class="colour-chip" data-colour="Pink">Pink</button>
+                    <button class="colour-chip" data-colour="Multicolour">Multicolour</button>
+                </div>
+            </div>
+
+            <div class="product-option">
+                <label>SIZE</label>
+                <div class="size-options">
+                    <button class="size-chip active" data-size="Standard">Standard</button>
+                    <button class="size-chip" data-size="Custom">Custom</button>
+                </div>
+            </div>
+
+            <div class="product-option">
+                <label>QUANTITY</label>
+                <div class="quantity-control">
+                    <button id="decreaseQuantity" aria-label="Decrease quantity">−</button>
+                    <span id="quantityValue">1</span>
+                    <button id="increaseQuantity" aria-label="Increase quantity">+</button>
+                </div>
+            </div>
+
+            <button class="add-to-bag-button" id="addToBagButton">
+                ADD TO BAG
+            </button>
+
+            <button class="save-product-button" id="saveProductButton">
+                ♡ SAVE TO WISHLIST
+            </button>
+
+            <div class="product-promise">
+                <span>✦</span>
+                <div>
+                    <strong>Made with care.</strong>
+                    <p>Thoughtfully handcrafted, beautifully yours.</p>
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <nav class="bottom-navigation">
+        <a href="home.html" class="nav-item">
+            <span>⌂</span><small>Home</small>
+        </a>
+        <a href="shop.html" class="nav-item active">
+            <span>⌕</span><small>Shop</small>
+        </a>
+        <a href="wishlist.html" class="nav-item">
+            <span>♡</span><small>Wishlist</small>
+        </a>
+        <a href="cart.html" class="nav-item">
+            <span>▢</span><small>Bag</small>
+        </a>
+        <a href="account.html" class="nav-item">
+            <span>♙</span><small>Account</small>
+        </a>
+    </nav>
+
+    <script src="js/wishlist.js"></script>
+    <script src="js/product.js"></script>
+
+</body>
+</html>

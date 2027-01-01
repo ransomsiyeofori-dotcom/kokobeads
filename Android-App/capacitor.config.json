@@ -1,5 +1,5 @@
 {
   "appId": "com.kokobeads.app",
   "appName": "KOKOBEADS",
-  "webDir": "../Frontend"
+  "webDir": "www"
 }

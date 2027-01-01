@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#fbf7f1">
+    <title>My Orders | KOKOBEADS</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+    <header class="app-header">
+        <a href="account.html" class="icon-button">‹</a>
+        <a href="account.html" class="brand">
+            <span>KOKOBEADS</span>
+            <small>AFRICAN BEAUTY. TIMELESS ELEGANCE.</small>
+        </a>
+        <a href="cart.html" class="icon-button">♡</a>
+    </header>
+
+    <main class="orders-page">
+
+        <section class="orders-heading">
+            <span class="eyebrow">YOUR SHOPPING JOURNEY</span>
+            <h1>My <em>Orders.</em></h1>
+            <p>Every beautiful piece you've ordered, all in one place.</p>
+        </section>
+
+        <div id="ordersMessage" class="orders-message" role="status" aria-live="polite">
+            Loading your orders...
+        </div>
+
+        <section id="ordersList" class="orders-list"></section>
+
+        <div id="emptyOrders" class="empty-orders" hidden>
+            <div class="empty-orders-icon">♡</div>
+            <h2>No orders yet</h2>
+            <p>Your next favourite piece is waiting to be discovered.</p>
+            <a href="shop.html" class="orders-shop-button">EXPLORE COLLECTION <span>→</span></a>
+        </div>
+
+        <a href="account.html" class="orders-back-link">← BACK TO MY ACCOUNT</a>
+
+    </main>
+
+    <nav class="bottom-nav">
+        <a href="home.html"><span>⌂</span><small>Home</small></a>
+        <a href="shop.html"><span>◇</span><small>Shop</small></a>
+        <a href="wishlist.html"><span>♡</span><small>Wishlist</small></a>
+        <a href="cart.html"><span>▢</span><small>Bag</small></a>
+        <a href="account.html" class="active"><span>♙</span><small>Account</small></a>
+    </nav>
+
+    <script src="js/auth-bundle.js"></script>
+    <script src="js/orders.js"></script>
+
+</body>
+</html>
