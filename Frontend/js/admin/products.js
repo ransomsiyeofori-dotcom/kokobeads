@@ -234,11 +234,6 @@ async function saveProduct(event) {
         return;
     }
 
-    if (imageFiles.length > 0 && imageFiles.length !== 5) {
-        showProductMessage("Please select exactly five images when uploading or replacing product images.");
-        return;
-    }
-
     for (const file of imageFiles) {
         formData.append("images", file);
     }

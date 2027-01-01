@@ -132,7 +132,7 @@ exports.createProduct = async (req, res) => {
 
         uploadedImages = await uploadImages(req.files);
 
-        if (productData.isActive && uploadedImages.length < 5) {
+        if (productData.isActive && uploadedImages.length < 1) {
             await Promise.allSettled(
                 uploadedImages.map(image =>
                     deleteFromCloudinary(image.publicId)
@@ -141,7 +141,7 @@ exports.createProduct = async (req, res) => {
 
             return res.status(400).json({
                 success: false,
-                message: "A published product must have at least five images."
+                message: "A published product must have at least one image."
             });
         }
 
@@ -207,7 +207,7 @@ exports.updateProduct = async (req, res) => {
 
         Object.assign(product, productData);
 
-        if (product.isActive && product.images.length < 5) {
+        if (product.isActive && product.images.length < 1) {
             if (uploadedImages.length) {
                 await Promise.allSettled(
                     uploadedImages.map(image =>
@@ -219,7 +219,7 @@ exports.updateProduct = async (req, res) => {
 
             return res.status(400).json({
                 success: false,
-                message: "A published product must have at least five images."
+                message: "A published product must have at least one image."
             });
         }
 
@@ -326,10 +326,10 @@ exports.updateProductStatus = async (req, res) => {
             });
         }
 
-        if (isActive && product.images.length < 5) {
+        if (isActive && product.images.length < 1) {
             return res.status(400).json({
                 success: false,
-                message: "Upload at least five product images before publishing."
+                message: "Upload at least one product image before publishing."
             });
         }
 

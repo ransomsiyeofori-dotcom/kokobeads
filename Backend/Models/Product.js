@@ -55,9 +55,10 @@ const productSchema = new mongoose.Schema({
         default: [],
         validate: {
             validator: function(images) {
-                return this.isActive === false || images.length >= 5;
+                return images.length <= 5 &&
+                    (this.isActive === false || images.length >= 1);
             },
-            message: "Published products must have at least five images."
+            message: "Published products must have at least one image, with a maximum of five."
         }
     },
 
