@@ -13,8 +13,10 @@
     <link rel="stylesheet" href="css/app.css">
 
     <style>
-        body {
-            background: #fbd5e3 !important;
+        html, body {
+            background: #FBD5E3 !important;
+            margin: 0;
+            min-height: 100%;
         }
 
         #kokoLaunchVideo {
@@ -27,8 +29,18 @@
             max-width: 100vw;
             max-height: 100vh;
             object-fit: contain;
-            background: #fbd5e3;
+            background: #FBD5E3;
+            border: 0;
+            outline: none;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
             z-index: 999999;
+        }
+
+        #kokoLaunchVideo.is-playing {
+            opacity: 1;
+            visibility: visible;
         }
 
         body.video-playing {
@@ -48,7 +60,10 @@
         autoplay
         muted
         playsinline
+        webkit-playsinline
         preload="auto"
+        disablepictureinpicture
+        controlslist="nodownload noplaybackrate noremoteplayback"
         aria-label="KOKOBEADS brand introduction"
     >
         <source src="videos/Kokobeads.mp4" type="video/mp4">
@@ -110,17 +125,33 @@
     <script>
         (() => {
             const video = document.getElementById("kokoLaunchVideo");
+            let launchTimer;
 
             video.muted = true;
-            video.play().catch(error => {
-                console.warn("Video autoplay issue:", error);
-            });
+            video.defaultMuted = true;
+            video.controls = false;
 
-            setTimeout(() => {
+            function showWelcome() {
+                clearTimeout(launchTimer);
                 video.pause();
                 video.remove();
                 document.body.classList.remove("video-playing");
-            }, 5000);
+            }
+
+            video.addEventListener("playing", () => {
+                video.classList.add("is-playing");
+
+                if (!launchTimer) {
+                    launchTimer = setTimeout(showWelcome, 5000);
+                }
+            }, { once: true });
+
+            video.addEventListener("error", showWelcome, { once: true });
+
+            video.play().catch(error => {
+                console.warn("KOKOBEADS launch video could not autoplay:", error);
+                showWelcome();
+            });
         })();
     </script>
 
