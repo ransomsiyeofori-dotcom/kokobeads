@@ -10,6 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
 
     <link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/home.css">
 </head>
 <body class="home-screen">
 
@@ -78,54 +79,31 @@
         </section>
 
         <section class="home-products">
+
             <div class="home-section-heading">
                 <div>
-                    <span class="eyebrow">CURATED WITH LOVE</span>
-                    <h2>Discover our pieces</h2>
+                    <span class="eyebrow">JUST ARRIVED</span>
+                    <h2>New Arrivals</h2>
                 </div>
-                <a href="shop.html">View all <span>→</span></a>
+                <a href="shop.html">View all →</a>
             </div>
 
-            <div class="home-product-grid">
-
-                <a href="shop.html?category=bracelets" class="home-product-card">
-                    <div class="home-product-image">
-                        <img src="assets/bracelets.jpg" alt="Handcrafted beaded bracelets">
-                        <span class="home-product-tag">HANDMADE</span>
-                        <span class="material-symbols-outlined">favorite</span>
-                    </div>
-                    <h3>Beaded Bracelets</h3>
-                    <p>Explore the collection</p>
-                </a>
-
-                <a href="shop.html?category=necklaces" class="home-product-card">
-                    <div class="home-product-image">
-                        <img src="assets/necklace.png" alt="Handcrafted beaded necklaces">
-                        <span class="material-symbols-outlined">favorite</span>
-                    </div>
-                    <h3>Beaded Necklaces</h3>
-                    <p>Explore the collection</p>
-                </a>
-
-                <a href="shop.html?category=anklets" class="home-product-card">
-                    <div class="home-product-image">
-                        <img src="assets/Anklet-beads.png" alt="Handcrafted beaded anklets">
-                        <span class="material-symbols-outlined">favorite</span>
-                    </div>
-                    <h3>Beaded Anklets</h3>
-                    <p>Explore the collection</p>
-                </a>
-
-                <a href="shop.html?category=waist-beads" class="home-product-card">
-                    <div class="home-product-image">
-                        <img src="assets/waist-beaded.png" alt="Handcrafted African waist beads">
-                        <span class="material-symbols-outlined">favorite</span>
-                    </div>
-                    <h3>Waist Beads</h3>
-                    <p>Explore the collection</p>
-                </a>
-
+            <div class="home-product-grid" id="newArrivalsGrid">
+                <p class="home-loading">Discovering beautiful pieces...</p>
             </div>
+
+            <div class="home-section-heading home-featured-heading">
+                <div>
+                    <span class="eyebrow">OUR FAVOURITES</span>
+                    <h2>Featured Pieces</h2>
+                </div>
+                <a href="shop.html">Shop all →</a>
+            </div>
+
+            <div class="home-product-grid" id="featuredProductsGrid">
+                <p class="home-loading">Loading our featured pieces...</p>
+            </div>
+
         </section>
 
         <section class="home-brand-note">
@@ -159,6 +137,7 @@
         </a>
     </nav>
 
+    <script src="js/wishlist.js"></script>
     <script src="js/home.js"></script>
 
 </body>
