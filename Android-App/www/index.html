@@ -11,11 +11,48 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/app.css">
-    <link rel="stylesheet" href="css/preloader.css">
+
+    <style>
+        body {
+            background: #fbd5e3 !important;
+        }
+
+        #kokoLaunchVideo {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: auto;
+            height: auto;
+            max-width: 100vw;
+            max-height: 100vh;
+            object-fit: contain;
+            background: #fbd5e3;
+            z-index: 999999;
+        }
+
+        body.video-playing {
+            overflow: hidden;
+        }
+
+        body.video-playing .welcome-cover {
+            visibility: hidden;
+        }
+    </style>
 </head>
 
-<body class="welcome-screen">
+<body class="welcome-screen video-playing">
 
+    <video
+        id="kokoLaunchVideo"
+        autoplay
+        muted
+        playsinline
+        preload="auto"
+        aria-label="KOKOBEADS brand introduction"
+    >
+        <source src="videos/Kokobeads.mp4" type="video/mp4">
+    </video>
 
     <main class="welcome-cover">
 
@@ -70,6 +107,22 @@
 
     </main>
 
-    <script src="js/preloader.js"></script>
+    <script>
+        (() => {
+            const video = document.getElementById("kokoLaunchVideo");
+
+            video.muted = true;
+            video.play().catch(error => {
+                console.warn("Video autoplay issue:", error);
+            });
+
+            setTimeout(() => {
+                video.pause();
+                video.remove();
+                document.body.classList.remove("video-playing");
+            }, 5000);
+        })();
+    </script>
+
 </body>
 </html>
